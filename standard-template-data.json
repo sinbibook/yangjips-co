@@ -1,0 +1,6505 @@
+{
+  "metadata": {
+    "version": "1.0.0",
+    "generatedAt": "2026-12-24T02:20:35.385327412Z",
+    "templateType": "full_banner_slider_group",
+    "propertyId": "01a2502a-45fc-70d1-8d72-28088fb11bef",
+    "homepageId": "01a2a5d6-bc6d-79a2-9765-9d4adb34b712"
+  },
+  "property": {
+    "id": "01a2502a-45fc-70d1-8d72-28088fb11bef",
+    "name": "제부도 양지 오션뷰 펜션",
+    "nameEn": "Jebudo Yangji Ocean View Pension",
+    "description": "제부도 해수욕장 도보 6분 오션뷰! 평수별 다양한 온돌·침대 객실과 공용 바비큐까지 한 번에 즐기는 제부도 양지펜션입니다.",
+    "subtitle": "yangjips.co.kr",
+    "address": "경기 화성시 만세구 서신면 해안길 353-6 양지 펜션",
+    "latitude": 37.1728738750786,
+    "longitude": 126.617008489078,
+    "contactPhone": [
+      "010-2018-0657"
+    ],
+    "contactEmail": "",
+    "checkin": "15:00",
+    "checkout": "11:00",
+    "checkInOutInfo": "[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 18시 00분\n※ 18시 이후 입실 예정 시 펜션으로 사전 문의 바랍니다.",
+    "usageGuide": "- 숙소의 이벤트, 부대시설은 숙소 상황에 따라 변동될 수 있습니다.\n- 반려동물 동반 불가합니다.\n- 미성년자는 보호자 동반 없이 입실이 불가합니다.\n\n[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 18시 00분\n※ 18시 이후 입실 예정 시 펜션으로 사전 문의 바랍니다.\n\n[인원추가정보]\n[연령기준]\n- 성인: 8세 이상\n- 아동: 24개월 이상~8세 미만\n- 유아: 24개월 미만\n\n[추가 요금]\n- 전객실\n- 요금: 성인 1인 20,000원, 아동 1인 20,000원, 유아 무료\n(1박기준/현장결제)\n※ 영유아 기준 인원 포함 / 최대 인원 초과 불가\n\n[공용바베큐]\n- 이용 객실: 전 객실\n- 이용 장소: 바베큐장\n- 바배큐 형태: 숯+그릴\n- 제공 구성: 숯+그릴\n- 요금: 2~4인 30,000원 / 6~8인 50,000원 (1박 기준/현장 결제)\n- 준비 소요시간: 5~10분\n- 이용 시간: 15:00~20:00\n- 우천 시: 이용 가능\n- 동계 시: 이용 가능\n- 강풍 시: 이용 가능\n※ 9인 이상 단체 이용 시 펜션 별도 문의 필수\n\n[부대시설]\n[세미나실]\n- 구비 시설: 화이트보드 및 빔프로젝터 등 설치\n- 수용 인원: 약 80명\n- 요금: 1시간 100,000원\n- 이용 방법: 예약 필수 (미예약 시 이용 불가)\n- 결제 방식: 현장 결제\n\n[편의 및 주변 시설]\n- 와이파이 보유\n- 소화기 보유\n- 연기 감지기 보유\n- 일산화탄소 감지기 보유\n- 엘리베이터 미보유\n- 넷플릭스, OTT 이용 가능\n※ 개인 계정 필요\n\n[주변여행지]\n- 제부도 해수욕장 도보 6분\n- 제비꼬리길 도보 8분\n- 전곡항 빨강등대 차량 20분\n\n[주차장]\n- 주차장 보유\n- 이용 요금: 무료\n- 주차 대수: 최대 60대\n- 전기차 충전기 이용 불가\n※ 현장 상황에 따라 이용 불가할 수 있습니다.\n\n[교통편]\n- 자가용: 서울-과천-군포시내-47번 국도-39번 국도-서신-송교리행-제부도\n- 대중교통: 수원역 1004번 버스, 금정역 330번 버스, 사당역 1002번 버스, 제부도 입구 하차 후 마을버스 탑승 해안산책로 정류장 하차",
+    "reservationGuide": "- 숙소의 이벤트, 부대시설은 숙소 상황에 따라 변동될 수 있습니다.\n- 반려동물 동반 불가합니다.\n- 미성년자는 보호자 동반 없이 입실이 불가합니다.",
+    "province": "도/시",
+    "city": "시/군/구",
+    "domain": "yangjips.co.kr",
+    "realtimeBookingId": "",
+    "ybsId": "",
+    "tripPropertyId": "14150",
+    "partnerType": "distributor_b",
+    "tripProviderName": "(주)신비서",
+    "amenities": [
+      "주차장",
+      "흡연구역(지정장소)"
+    ],
+    "nearbyAttractions": [
+      "바다(도보5분)",
+      "해수욕장"
+    ],
+    "services": [ ],
+    "propertyThemes": [ ],
+    "propertyTypes": [ ],
+    "businessInfo": {
+      "businessName": "양지펜션",
+      "businessNumber": "709-18-02532",
+      "representativeName": "조성수",
+      "businessAddress": "경기 화성시 만세구 서신면 제부리 290-41",
+      "businessPhone": "",
+      "businessEmail": "",
+      "businessType": "corporate",
+      "businessCategory": "숙박업",
+      "eCommerceRegistrationNumber": ""
+    },
+    "contractInfo": {
+      "contractStartDate": "2025-09-10T00:00:00.000Z",
+      "contractEndDate": "2025-09-12T00:00:00.000Z",
+      "contractStatus": "active",
+      "contactName": "담당자명",
+      "contactEmail": "담당자 이메일",
+      "contactPhone": "담당자 전화번호",
+      "paymentTerms": null,
+      "cancellationPolicy": null,
+      "bankName": "은행명",
+      "accountNumber": "계좌번호",
+      "accountHolder": "예금주",
+      "commissionRate": 0,
+      "securityDeposit": 0
+    },
+    "facilities": [
+      {
+        "id": "01a2a5a6-5f2b-7381-903f-6a019f90e98c",
+        "name": "오션뷰",
+        "description": "창 너머로 펼쳐지는 풍경이\n머무는 시간의 흐름을 한층 더 여유롭게 만듭니다.",
+        "usageGuide": "",
+        "displayOrder": 0,
+        "images": [
+          {
+            "id": "01a2a5a6-726b-743b-97a8-1444ca830e8e",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2a5a6-5f2b-7381-903f-6a019f90e98c/main/1798075478301-1racevd5wt.jpg",
+            "sortOrder": 0,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2a5a6-72b4-7646-bbe9-87d428da5abd",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2a5a6-5f2b-7381-903f-6a019f90e98c/main/1798075478288-hmyl33vd8t.jpg",
+            "sortOrder": 1,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2a5a6-727b-7988-af04-1e207966385e",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2a5a6-5f2b-7381-903f-6a019f90e98c/main/1798075478291-6ckxi125bh.jpg",
+            "sortOrder": 2,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2a5a6-72ee-7d94-a386-c5234218a060",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2a5a6-5f2b-7381-903f-6a019f90e98c/main/1798075478291-mmaz4zgnnm.jpg",
+            "sortOrder": 3,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2a5a6-72ab-7f20-b01b-1a1418048969",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2a5a6-5f2b-7381-903f-6a019f90e98c/main/1798075478290-esw9ujrb25.JPG",
+            "sortOrder": 4,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          }
+        ]
+      },
+      {
+        "id": "01a25e1c-c2c6-73ef-b88e-3483aa21320f",
+        "name": "공용바베큐",
+        "description": "",
+        "usageGuide": "- 이용 객실: 전 객실\n- 이용 장소: 바베큐장\n- 바배큐 형태: 숯+그릴\n- 제공 구성: 숯+그릴\n- 요금: 2~4인 30,000원 / 6~8인 50,000원 (1박 기준/현장 결제)\n- 준비 소요시간: 5~10분\n- 이용 시간: 15:00~20:00\n- 우천 시: 이용 가능\n- 동계 시: 이용 가능\n- 강풍 시: 이용 가능\n※ 9인 이상 단체 이용 시 펜션 별도 문의 필수",
+        "displayOrder": 1,
+        "images": [
+          {
+            "id": "01a2a5a6-74d3-742b-a18c-ae2a8cfce882",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a25e1c-c2c6-73ef-b88e-3483aa21320f/main/1798075478859-2chbxq0dsa.jpg",
+            "sortOrder": 0,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2a5a6-74fe-747e-b0b7-63d55a5133be",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a25e1c-c2c6-73ef-b88e-3483aa21320f/main/1798075478852-ybvxyftpvz.jpg",
+            "sortOrder": 1,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2a5a6-74a5-70f9-ac9a-76ca67479010",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a25e1c-c2c6-73ef-b88e-3483aa21320f/main/1798075478855-t9qbsmdmhu.jpg",
+            "sortOrder": 2,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2a5a6-7468-7cb0-9de2-638b0058099c",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a25e1c-c2c6-73ef-b88e-3483aa21320f/main/1798075478862-e3igq7tj8f.jpg",
+            "sortOrder": 3,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2a5a6-7490-71fe-8275-c29291389ffc",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a25e1c-c2c6-73ef-b88e-3483aa21320f/main/1798075478858-gwhjmrlf39.jpg",
+            "sortOrder": 4,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2a5a6-7507-7ca2-ad00-8b3184052b56",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a25e1c-c2c6-73ef-b88e-3483aa21320f/main/1798075478867-kpxmgapfjt.jpg",
+            "sortOrder": 5,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          }
+        ]
+      },
+      {
+        "id": "01a2a5a6-5f2b-787b-93a5-912899d8c735",
+        "name": "인근 해변",
+        "description": "조금만 걸음을 옮기면 마주하는 바다 풍경과 \n자연을 가까이에서 마주하는 순간 속에서\n소소한 즐거움을 발견할 수 있습니다.",
+        "usageGuide": "",
+        "displayOrder": 2,
+        "images": [
+          {
+            "id": "01a2a5a6-7a92-7fbc-9116-a024fbccc4e1",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2a5a6-5f2b-787b-93a5-912899d8c735/main/1798075480455-uc06pdrjvg.jpg",
+            "sortOrder": 0,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2a5a6-7acf-7256-adf1-89ff31b0841e",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2a5a6-5f2b-787b-93a5-912899d8c735/main/1798075480462-hg4260t8b5.jpg",
+            "sortOrder": 1,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2a5a6-7aad-715a-9a13-e75a178ca8a6",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2a5a6-5f2b-787b-93a5-912899d8c735/main/1798075480456-4usq3gk6sk.JPG",
+            "sortOrder": 2,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2a5a6-7b63-7d1b-89dd-bfd9d32f9f21",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2a5a6-5f2b-787b-93a5-912899d8c735/main/1798075480459-b0bfpwect6.JPG",
+            "sortOrder": 3,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2a5a6-7ae4-709f-94e7-12fff987945c",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2a5a6-5f2b-787b-93a5-912899d8c735/main/1798075480463-3p9266j3op.jpg",
+            "sortOrder": 4,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2a5a6-7ae6-7e06-abff-c2a1c9fe540f",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2a5a6-5f2b-787b-93a5-912899d8c735/main/1798075480462-f6wiwrj2ph.jpg",
+            "sortOrder": 5,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          }
+        ]
+      },
+      {
+        "id": "01a2a5a6-5f2b-78ee-bf65-cb3c9d89f8ec",
+        "name": "산책로",
+        "description": "",
+        "usageGuide": "",
+        "displayOrder": 3,
+        "images": [
+          {
+            "id": "01a2a5a6-7878-7dd4-81b5-722fe75abb68",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2a5a6-5f2b-78ee-bf65-cb3c9d89f8ec/main/1798075479879-8a29tqedu8.jpg",
+            "sortOrder": 0,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2a5a6-788c-7ae9-a0e0-d707e407b95f",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2a5a6-5f2b-78ee-bf65-cb3c9d89f8ec/main/1798075479878-ptoue37f0t.jpg",
+            "sortOrder": 1,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2a5a6-793b-7b94-a858-429ac08039c1",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2a5a6-5f2b-78ee-bf65-cb3c9d89f8ec/main/1798075479878-y3flmucefr.jpg",
+            "sortOrder": 2,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2a5a6-7860-7c1c-b253-b2f3d20c691e",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2a5a6-5f2b-78ee-bf65-cb3c9d89f8ec/main/1798075479880-76madan9e9.JPG",
+            "sortOrder": 3,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          }
+        ]
+      },
+      {
+        "id": "01a2a5a6-5f2b-794a-a9fe-9ddd0769ee72",
+        "name": "식당",
+        "description": "바다의 풍경과 함께\n소중한 사람들과 맛있는 식사를 하며 즐거운 시간을 보내보세요.",
+        "usageGuide": "",
+        "displayOrder": 4,
+        "images": [
+          {
+            "id": "01a2a5a6-76fa-7b26-ade1-0178e4008424",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2a5a6-5f2b-794a-a9fe-9ddd0769ee72/main/1798075479389-iq84pw5nbl.jpg",
+            "sortOrder": 0,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2a5a6-76fa-7f3c-8ddc-b3955a67b494",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2a5a6-5f2b-794a-a9fe-9ddd0769ee72/main/1798075479386-b033g6azyj.jpg",
+            "sortOrder": 1,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2a5a6-76a2-78e9-ae7d-aeead0b9bd24",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2a5a6-5f2b-794a-a9fe-9ddd0769ee72/main/1798075479391-40m7fjhut0.jpg",
+            "sortOrder": 2,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2a5a6-76d1-7dd2-a217-fb2c2fb99a43",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2a5a6-5f2b-794a-a9fe-9ddd0769ee72/main/1798075479388-w17vvd9arf.jpg",
+            "sortOrder": 3,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2a5a6-768f-744e-92fd-e5efff66c2a1",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2a5a6-5f2b-794a-a9fe-9ddd0769ee72/main/1798075479386-ze7v11z3c2.jpg",
+            "sortOrder": 4,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          }
+        ]
+      }
+    ],
+    "refundPolicies": [
+      {
+        "refundProcessingDays": 10,
+        "refundRate": 100
+      },
+      {
+        "refundProcessingDays": 9,
+        "refundRate": 90
+      },
+      {
+        "refundProcessingDays": 8,
+        "refundRate": 80
+      },
+      {
+        "refundProcessingDays": 7,
+        "refundRate": 70
+      },
+      {
+        "refundProcessingDays": 6,
+        "refundRate": 60
+      },
+      {
+        "refundProcessingDays": 5,
+        "refundRate": 50
+      },
+      {
+        "refundProcessingDays": 4,
+        "refundRate": 40
+      },
+      {
+        "refundProcessingDays": 3,
+        "refundRate": 30
+      },
+      {
+        "refundProcessingDays": 2,
+        "refundRate": 20
+      },
+      {
+        "refundProcessingDays": 1,
+        "refundRate": 10
+      },
+      {
+        "refundProcessingDays": 0,
+        "refundRate": 0
+      }
+    ],
+    "refundSettings": {
+      "customerRefundNotice": "",
+      "immediateRefundEnabled": true,
+      "immediateRefundTimeLimit": "60",
+      "immediateRefundMinuteLimit": "10",
+      "sameDayReservationHourLimit": "0"
+    },
+    "images": [
+      {
+        "thumbnail": [
+          {
+            "id": "01a29cdf-e22b-7db0-8feb-a8e4da101527",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/22/OLUrBcHt07nq.jpg",
+            "sortOrder": 0,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          }
+        ],
+        "exterior": [
+          {
+            "id": "01a29cdf-e22c-74bc-a861-c7fbd76963bf",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/22/j0w8Tsf6WVGZ.jpg",
+            "sortOrder": 0,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a29cdf-e22c-7743-97d6-cbe04fd08dce",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/22/R2PqF0uYwxEr.jpg",
+            "sortOrder": 1,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a29cdf-e22c-78f1-9aa8-5c5248aeee4d",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/22/U4ciLQA6oOgY.jpg",
+            "sortOrder": 2,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a29cdf-e22c-7a65-8ca8-1b66690dbe79",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/22/YCPKiLyw76v0.jpg",
+            "sortOrder": 3,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a29cdf-e22c-7b93-9ab1-a48db88471e5",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/22/SuBwkxNhYUpE.jpg",
+            "sortOrder": 4,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a29cdf-e22c-7c85-b76b-6d81714d57a7",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/22/DTA8Y3u4Qc27.jpg",
+            "sortOrder": 5,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a29cdf-e22c-7d5b-a8fe-719f5be85def",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/22/OxvrRpSMbowN.jpg",
+            "sortOrder": 6,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a29cdf-e22c-7e39-94c7-75faa93bbe13",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/22/Fg5YBCmqnpeW.jpg",
+            "sortOrder": 7,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a29cdf-e22c-7efe-9774-69ca09708379",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/22/hWPew2d7cF4D.jpg",
+            "sortOrder": 8,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a29cdf-e22c-7fbf-9f27-8d6c12a61504",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/22/V7toxEmOYXMy.jpg",
+            "sortOrder": 9,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a29cdf-e22d-71fe-b297-2c58aa4a4e33",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/22/UcN70d21YOGh.jpg",
+            "sortOrder": 10,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          }
+        ],
+        "surrounding": [ ],
+        "commonArea": [ ]
+      }
+    ]
+  },
+  "rooms": [
+    {
+      "id": "01a25e71-08cd-7f29-9c81-2d774cb6aca0",
+      "name": "온돌10평1(오션뷰,원룸형,랜덤배정)",
+      "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
+      "roomInfo": "",
+      "usageGuide": "",
+      "group": null,
+      "size": 33.06,
+      "baseOccupancy": 3,
+      "maxOccupancy": 4,
+      "totalRoomCount": {
+        "bedroom": 0,
+        "bathroom": 1,
+        "livingRoom": 0,
+        "ondol": 1,
+        "kitchen": 1
+      },
+      "bedTypes": [
+        "바닥침구"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "ondol",
+          "bedCount": {
+            "double": 0,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 3
+          }
+        }
+      ],
+      "amenities": [
+        "헤어드라이어",
+        "에어컨",
+        "TV",
+        "무선인터넷",
+        "취사시설/도구",
+        "전기밥솥",
+        "냉장고",
+        "전기포트",
+        "금연",
+        "화재 감지기",
+        "소화기",
+        "인덕션",
+        "남녀공용",
+        "욕실용품"
+      ],
+      "roomViews": [
+        "바다전망(씨뷰)"
+      ],
+      "roomStructures": [
+        "원룸형"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "18:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "Y"
+      },
+      "images": [
+        {
+          "thumbnail": [
+            {
+              "id": "01a2a0a2-464e-74c6-bb58-ba28744abae7",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/22/f6sGRxMqngdF.jpg",
+              "sortOrder": 1,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "interior": [
+            {
+              "id": "01a2a0a2-464e-7500-abc1-3bc58b6c0901",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/22/ovNt3sX10iOG.jpg",
+              "sortOrder": 2,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a0a2-464e-7538-8ac8-e0508ee6fa8b",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/22/A49HOohuyPgU.jpg",
+              "sortOrder": 3,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a0a2-464e-7592-9abe-fc962bbd7a0a",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/22/NQYIcPpy6Ots.jpg",
+              "sortOrder": 4,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a0a2-464e-75c9-a663-d6dca537c398",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/22/NyXldpAa16H8.jpg",
+              "sortOrder": 5,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a0a2-464e-7623-893d-f4a08dd1638f",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/22/h3eVyZREQn1w.jpg",
+              "sortOrder": 6,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a0a2-464e-7659-b647-c2492ff8bb49",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/22/6Iuh3ztwHb27.jpg",
+              "sortOrder": 7,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 1
+    },
+    {
+      "id": "01a25ec3-1dda-7652-9b8f-a3e271b9d3d9",
+      "name": "온돌10평2(오션뷰,원룸형,랜덤배정)",
+      "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
+      "roomInfo": "",
+      "usageGuide": "",
+      "group": null,
+      "size": 33.06,
+      "baseOccupancy": 3,
+      "maxOccupancy": 4,
+      "totalRoomCount": {
+        "bedroom": 0,
+        "bathroom": 1,
+        "livingRoom": 0,
+        "ondol": 1,
+        "kitchen": 1
+      },
+      "bedTypes": [
+        "바닥침구"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "ondol",
+          "bedCount": {
+            "double": 0,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 3
+          }
+        }
+      ],
+      "amenities": [
+        "헤어드라이어",
+        "에어컨",
+        "TV",
+        "무선인터넷",
+        "취사시설/도구",
+        "전기밥솥",
+        "냉장고",
+        "전기포트",
+        "금연",
+        "화재 감지기",
+        "소화기",
+        "인덕션",
+        "남녀공용",
+        "욕실용품"
+      ],
+      "roomViews": [
+        "바다전망(씨뷰)"
+      ],
+      "roomStructures": [
+        "원룸형"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "18:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "Y"
+      },
+      "images": [
+        {
+          "thumbnail": [
+            {
+              "id": "01a2a0a2-4aa3-7332-8a94-1ee04ca75d10",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/22/UIWbZ14e03BL.jpg",
+              "sortOrder": 1,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "interior": [
+            {
+              "id": "01a2a0a2-4aa3-7383-b6fa-fce9f1055554",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/22/sN4BupeUTkLD.jpg",
+              "sortOrder": 2,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a0a2-4aa3-739b-bf84-c6c294d0de18",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/22/LKaNlp1rsSHC.jpg",
+              "sortOrder": 3,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a0a2-4aa3-73c9-be6f-1bfbd8dea553",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/22/irhXYwOeIlRb.jpg",
+              "sortOrder": 4,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a0a2-4aa3-73f7-af74-37dea60af019",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/22/nXxtfAaGlVNo.jpg",
+              "sortOrder": 5,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a0a2-4aa3-7450-bf86-3b4e7939b729",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/22/9wzRpEo7WkgL.jpg",
+              "sortOrder": 6,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 2
+    },
+    {
+      "id": "01a25ec3-2266-71af-aa3d-c941e958cf13",
+      "name": "온돌10평3(오션뷰,원룸형,랜덤배정)",
+      "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
+      "roomInfo": "",
+      "usageGuide": "",
+      "group": null,
+      "size": 33.06,
+      "baseOccupancy": 3,
+      "maxOccupancy": 4,
+      "totalRoomCount": {
+        "bedroom": 0,
+        "bathroom": 1,
+        "livingRoom": 0,
+        "ondol": 1,
+        "kitchen": 1
+      },
+      "bedTypes": [
+        "바닥침구"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "ondol",
+          "bedCount": {
+            "double": 0,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 3
+          }
+        }
+      ],
+      "amenities": [
+        "헤어드라이어",
+        "에어컨",
+        "TV",
+        "무선인터넷",
+        "취사시설/도구",
+        "전기밥솥",
+        "냉장고",
+        "전기포트",
+        "금연",
+        "화재 감지기",
+        "소화기",
+        "인덕션",
+        "남녀공용",
+        "욕실용품"
+      ],
+      "roomViews": [
+        "바다전망(씨뷰)"
+      ],
+      "roomStructures": [
+        "원룸형"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "18:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "Y"
+      },
+      "images": [
+        {
+          "thumbnail": [
+            {
+              "id": "01a2a499-e094-7f61-b1fd-4ea04eea1907",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/5cP38m67w9U4.jpg",
+              "sortOrder": 1,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "interior": [
+            {
+              "id": "01a2a499-e095-7171-9a29-c058e7d31f44",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/p723ogGxzvRQ.jpg",
+              "sortOrder": 2,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e095-71fe-aeee-56de95c88f5d",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/qut3QkX4ZrRs.jpg",
+              "sortOrder": 3,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e095-7243-9da2-1f44cfa21467",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/gORatywZLs52.jpg",
+              "sortOrder": 4,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e095-7285-bc34-ff8ba4372929",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/r24sbM1S9D5K.jpg",
+              "sortOrder": 5,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e095-72f5-aa67-e1be7fc1b593",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/yjs3MOEY7zDI.jpg",
+              "sortOrder": 6,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 3
+    },
+    {
+      "id": "01a25ec3-196f-7279-8b40-8dfacda10747",
+      "name": "온돌10평4(오션뷰,원룸형,랜덤배정)",
+      "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
+      "roomInfo": "",
+      "usageGuide": "",
+      "group": null,
+      "size": 33.06,
+      "baseOccupancy": 3,
+      "maxOccupancy": 4,
+      "totalRoomCount": {
+        "bedroom": 0,
+        "bathroom": 1,
+        "livingRoom": 0,
+        "ondol": 1,
+        "kitchen": 1
+      },
+      "bedTypes": [
+        "바닥침구"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "ondol",
+          "bedCount": {
+            "double": 0,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 3
+          }
+        }
+      ],
+      "amenities": [
+        "헤어드라이어",
+        "에어컨",
+        "TV",
+        "무선인터넷",
+        "취사시설/도구",
+        "전기밥솥",
+        "냉장고",
+        "전기포트",
+        "금연",
+        "화재 감지기",
+        "소화기",
+        "인덕션",
+        "남녀공용",
+        "욕실용품"
+      ],
+      "roomViews": [
+        "바다전망(씨뷰)"
+      ],
+      "roomStructures": [
+        "원룸형"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "18:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "Y"
+      },
+      "images": [
+        {
+          "thumbnail": [
+            {
+              "id": "01a2a499-e115-781f-8792-70a336f49fae",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/Dxptaeq3hvZP.jpg",
+              "sortOrder": 1,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "interior": [
+            {
+              "id": "01a2a499-e115-7993-8978-c9b53b338885",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/Py09w63SXhc8.jpg",
+              "sortOrder": 2,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e115-79f5-9ded-bf0f84c20960",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/vhoSnV0MkAUx.jpg",
+              "sortOrder": 3,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e115-7a76-867e-f44091c50cc9",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/EYeniROrogAb.jpg",
+              "sortOrder": 4,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e115-7b39-9b0d-8875e40a164b",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/bnfo4C6vPZE8.jpg",
+              "sortOrder": 5,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e115-7bbc-a234-ed52b7c4cc93",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/Hzn9M7Qh2wTx.jpg",
+              "sortOrder": 6,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 4
+    },
+    {
+      "id": "01a25ec3-19c9-70b1-bba7-3ab8b7e5a664",
+      "name": "온돌10평5(오션뷰,원룸형,랜덤배정)",
+      "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
+      "roomInfo": "",
+      "usageGuide": "",
+      "group": null,
+      "size": 33.06,
+      "baseOccupancy": 3,
+      "maxOccupancy": 4,
+      "totalRoomCount": {
+        "bedroom": 0,
+        "bathroom": 1,
+        "livingRoom": 0,
+        "ondol": 1,
+        "kitchen": 1
+      },
+      "bedTypes": [
+        "바닥침구"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "ondol",
+          "bedCount": {
+            "double": 0,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 3
+          }
+        }
+      ],
+      "amenities": [
+        "헤어드라이어",
+        "에어컨",
+        "TV",
+        "무선인터넷",
+        "취사시설/도구",
+        "전기밥솥",
+        "냉장고",
+        "전기포트",
+        "금연",
+        "화재 감지기",
+        "소화기",
+        "인덕션",
+        "남녀공용",
+        "욕실용품"
+      ],
+      "roomViews": [
+        "바다전망(씨뷰)"
+      ],
+      "roomStructures": [
+        "원룸형"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "18:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "Y"
+      },
+      "images": [
+        {
+          "thumbnail": [
+            {
+              "id": "01a2a499-e1b3-75a5-9893-8d01a8465111",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/uNJZxVeDBhiU.jpg",
+              "sortOrder": 1,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "interior": [
+            {
+              "id": "01a2a499-e1b3-7fe2-a0e0-9a516615a003",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/GkWqfAJVDNy1.jpg",
+              "sortOrder": 2,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e1b4-71eb-97b1-2bf04d2ea8cf",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/AsN0aK7bh9EM.jpg",
+              "sortOrder": 3,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e1b4-7241-aa13-2029c1640680",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/vn86CNf0y9oI.jpg",
+              "sortOrder": 4,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e1b4-72d5-b1ad-a776526187ef",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/u3l2cDoKVJ01.jpg",
+              "sortOrder": 5,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e1b4-73d9-9eed-2f9998683762",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/h36kO4N1ZuJP.jpg",
+              "sortOrder": 6,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 5
+    },
+    {
+      "id": "01a25ec3-1a22-7c43-a4ba-e28a7798c84f",
+      "name": "온돌10평6(오션뷰,원룸형,랜덤배정)",
+      "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
+      "roomInfo": "",
+      "usageGuide": "",
+      "group": null,
+      "size": 33.06,
+      "baseOccupancy": 3,
+      "maxOccupancy": 4,
+      "totalRoomCount": {
+        "bedroom": 0,
+        "bathroom": 1,
+        "livingRoom": 0,
+        "ondol": 1,
+        "kitchen": 1
+      },
+      "bedTypes": [
+        "바닥침구"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "ondol",
+          "bedCount": {
+            "double": 0,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 3
+          }
+        }
+      ],
+      "amenities": [
+        "헤어드라이어",
+        "에어컨",
+        "TV",
+        "무선인터넷",
+        "취사시설/도구",
+        "전기밥솥",
+        "냉장고",
+        "전기포트",
+        "금연",
+        "화재 감지기",
+        "소화기",
+        "인덕션",
+        "남녀공용",
+        "욕실용품"
+      ],
+      "roomViews": [
+        "바다전망(씨뷰)"
+      ],
+      "roomStructures": [
+        "원룸형"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "18:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "Y"
+      },
+      "images": [
+        {
+          "thumbnail": [
+            {
+              "id": "01a2a499-e213-700d-9f36-8f6745f13324",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/tNFEPH4l0nXx.jpg",
+              "sortOrder": 1,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "interior": [
+            {
+              "id": "01a2a499-e213-7337-b8eb-d40fda88a179",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/q5Qplyw8Zxk3.jpg",
+              "sortOrder": 2,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e213-74c0-9432-9aff881fecfb",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/Le7SapCRwkYV.jpg",
+              "sortOrder": 3,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e213-7504-b0df-95230578144f",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/68cBRxzK3DTg.jpg",
+              "sortOrder": 4,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e213-7571-b811-6996a2b9c2e8",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/aeTujVHBgCt3.jpg",
+              "sortOrder": 5,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e213-7616-9197-ab2fa8bb3284",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/3WJtoukmh2Hq.jpg",
+              "sortOrder": 6,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 6
+    },
+    {
+      "id": "01a25ec3-2369-71bc-84ba-8f315a98f6e6",
+      "name": "온돌10평7(오션뷰,원룸형,랜덤배정)",
+      "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
+      "roomInfo": "",
+      "usageGuide": "",
+      "group": null,
+      "size": 33.06,
+      "baseOccupancy": 3,
+      "maxOccupancy": 4,
+      "totalRoomCount": {
+        "bedroom": 0,
+        "bathroom": 1,
+        "livingRoom": 0,
+        "ondol": 1,
+        "kitchen": 1
+      },
+      "bedTypes": [
+        "바닥침구"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "ondol",
+          "bedCount": {
+            "double": 0,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 3
+          }
+        }
+      ],
+      "amenities": [
+        "헤어드라이어",
+        "에어컨",
+        "TV",
+        "무선인터넷",
+        "취사시설/도구",
+        "전기밥솥",
+        "냉장고",
+        "전기포트",
+        "금연",
+        "화재 감지기",
+        "소화기",
+        "인덕션",
+        "남녀공용",
+        "욕실용품"
+      ],
+      "roomViews": [
+        "바다전망(씨뷰)"
+      ],
+      "roomStructures": [
+        "원룸형"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "18:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "Y"
+      },
+      "images": [
+        {
+          "thumbnail": [
+            {
+              "id": "01a2a499-e7e1-708d-b54f-bb7dcdaaef07",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/ZoezBCvPpntc.jpg",
+              "sortOrder": 1,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "interior": [
+            {
+              "id": "01a2a499-e7e1-70ec-8d4b-f7416bcd3811",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/QflhIKEHLitX.jpg",
+              "sortOrder": 2,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e7e1-7278-a828-daef18db73dc",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/EoRhmniUI6Me.jpg",
+              "sortOrder": 3,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e7e1-72b9-b809-7457a5e20cf9",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/H3WhL2nB7G8Y.jpg",
+              "sortOrder": 4,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e7e1-7396-80f0-2c329f8e01e1",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/85E4cNxSt1yo.jpg",
+              "sortOrder": 5,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e7e1-743f-bf3c-9bb96127a71e",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/Bj6iyYvAGE9a.jpg",
+              "sortOrder": 6,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 7
+    },
+    {
+      "id": "01a25ec3-1f2c-76ed-ac59-e4a063c74d42",
+      "name": "온돌10평8(오션뷰,원룸형,랜덤배정)",
+      "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
+      "roomInfo": "",
+      "usageGuide": "",
+      "group": null,
+      "size": 33.06,
+      "baseOccupancy": 3,
+      "maxOccupancy": 4,
+      "totalRoomCount": {
+        "bedroom": 0,
+        "bathroom": 1,
+        "livingRoom": 0,
+        "ondol": 1,
+        "kitchen": 1
+      },
+      "bedTypes": [
+        "바닥침구"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "ondol",
+          "bedCount": {
+            "double": 0,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 3
+          }
+        }
+      ],
+      "amenities": [
+        "헤어드라이어",
+        "에어컨",
+        "TV",
+        "무선인터넷",
+        "취사시설/도구",
+        "전기밥솥",
+        "냉장고",
+        "전기포트",
+        "금연",
+        "화재 감지기",
+        "소화기",
+        "인덕션",
+        "남녀공용",
+        "욕실용품"
+      ],
+      "roomViews": [
+        "바다전망(씨뷰)"
+      ],
+      "roomStructures": [
+        "원룸형"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "18:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "Y"
+      },
+      "images": [
+        {
+          "thumbnail": [
+            {
+              "id": "01a2a499-e88c-7c73-92fa-75abf5fc34a9",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/xgQN35eu2FIn.jpg",
+              "sortOrder": 1,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "interior": [
+            {
+              "id": "01a2a499-e88c-7ccc-a28d-604510ed9507",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/HJ4mylWRwxYL.jpg",
+              "sortOrder": 2,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e88c-7d66-a078-51e4bf8b90fa",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/7nS28D5lohm0.jpg",
+              "sortOrder": 3,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e88c-7d82-ad3f-5b7676adede3",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/yKAzT8p0ednf.jpg",
+              "sortOrder": 4,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e88c-7dc2-a984-88e70e112c2f",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/zeFPk0sD6hi4.jpg",
+              "sortOrder": 5,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e88c-7e1c-8fd0-91f6887ea51a",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/ShxP7u4MCZLm.jpg",
+              "sortOrder": 6,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 8
+    },
+    {
+      "id": "01a25ec3-1a74-7f1f-bdc1-ab1cf48cd441",
+      "name": "온돌10평9(오션뷰,원룸형,랜덤배정)",
+      "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
+      "roomInfo": "",
+      "usageGuide": "",
+      "group": null,
+      "size": 33.06,
+      "baseOccupancy": 3,
+      "maxOccupancy": 4,
+      "totalRoomCount": {
+        "bedroom": 0,
+        "bathroom": 1,
+        "livingRoom": 0,
+        "ondol": 1,
+        "kitchen": 1
+      },
+      "bedTypes": [
+        "바닥침구"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "ondol",
+          "bedCount": {
+            "double": 0,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 3
+          }
+        }
+      ],
+      "amenities": [
+        "헤어드라이어",
+        "에어컨",
+        "TV",
+        "무선인터넷",
+        "취사시설/도구",
+        "전기밥솥",
+        "냉장고",
+        "전기포트",
+        "금연",
+        "화재 감지기",
+        "소화기",
+        "인덕션",
+        "남녀공용",
+        "욕실용품"
+      ],
+      "roomViews": [
+        "바다전망(씨뷰)"
+      ],
+      "roomStructures": [
+        "원룸형"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "18:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "Y"
+      },
+      "images": [
+        {
+          "thumbnail": [
+            {
+              "id": "01a2a499-e259-7d6e-9774-9bb304f4a11f",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/DmfLeEQaOV8H.jpg",
+              "sortOrder": 1,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "interior": [
+            {
+              "id": "01a2a499-e259-7e2b-b078-21c595e67683",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/vPXGbFw7DQCI.jpg",
+              "sortOrder": 2,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e259-7edc-ac62-f4f2f241e160",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/r7EOwX1ZFhRC.jpg",
+              "sortOrder": 3,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e259-7fb2-9825-0db73279e4b5",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/0EQi6g3fAuJ2.jpg",
+              "sortOrder": 4,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e25a-706d-a329-ad70e2f5b471",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/V1JIcoeAW6G9.jpg",
+              "sortOrder": 5,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e25a-711b-8271-988e4c77cae3",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/R3kaJQKyZVze.jpg",
+              "sortOrder": 6,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 9
+    },
+    {
+      "id": "01a25ec3-1ac1-7650-9352-04a2e2241a27",
+      "name": "온돌10평10(오션뷰,원룸형,랜덤배정)",
+      "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
+      "roomInfo": "",
+      "usageGuide": "",
+      "group": null,
+      "size": 33.06,
+      "baseOccupancy": 3,
+      "maxOccupancy": 4,
+      "totalRoomCount": {
+        "bedroom": 0,
+        "bathroom": 1,
+        "livingRoom": 0,
+        "ondol": 1,
+        "kitchen": 1
+      },
+      "bedTypes": [
+        "바닥침구"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "ondol",
+          "bedCount": {
+            "double": 0,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 3
+          }
+        }
+      ],
+      "amenities": [
+        "헤어드라이어",
+        "에어컨",
+        "TV",
+        "무선인터넷",
+        "취사시설/도구",
+        "전기밥솥",
+        "냉장고",
+        "전기포트",
+        "금연",
+        "화재 감지기",
+        "소화기",
+        "인덕션",
+        "남녀공용",
+        "욕실용품"
+      ],
+      "roomViews": [
+        "바다전망(씨뷰)"
+      ],
+      "roomStructures": [
+        "원룸형"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "18:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "Y"
+      },
+      "images": [
+        {
+          "thumbnail": [
+            {
+              "id": "01a2a499-e31d-730c-ae2d-4552ac6138f7",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/We4nCpmIjaP9.jpg",
+              "sortOrder": 1,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "interior": [
+            {
+              "id": "01a2a499-e31d-767d-aa3f-697df5473161",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/qSHL8mvDupxf.jpg",
+              "sortOrder": 2,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e31d-7783-8dca-58535ef579eb",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/IaKw0Or7gVhA.jpg",
+              "sortOrder": 3,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e31d-77c5-a1b8-197be6a16486",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/sldS40Y8OXjL.jpg",
+              "sortOrder": 4,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e31d-7832-b771-732b66c3b861",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/UqbNQuEKp67V.jpg",
+              "sortOrder": 5,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e31d-790b-aacc-9bfe42d26f59",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/2bU5ipuy3NgE.jpg",
+              "sortOrder": 6,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 10
+    },
+    {
+      "id": "01a25ec3-23c6-7ed0-973f-f95868d6c241",
+      "name": "온돌10평11(오션뷰,원룸형,랜덤배정)",
+      "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
+      "roomInfo": "",
+      "usageGuide": "",
+      "group": null,
+      "size": 33.06,
+      "baseOccupancy": 3,
+      "maxOccupancy": 4,
+      "totalRoomCount": {
+        "bedroom": 0,
+        "bathroom": 1,
+        "livingRoom": 0,
+        "ondol": 1,
+        "kitchen": 1
+      },
+      "bedTypes": [
+        "바닥침구"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "ondol",
+          "bedCount": {
+            "double": 0,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 3
+          }
+        }
+      ],
+      "amenities": [
+        "헤어드라이어",
+        "에어컨",
+        "TV",
+        "무선인터넷",
+        "취사시설/도구",
+        "전기밥솥",
+        "냉장고",
+        "전기포트",
+        "금연",
+        "화재 감지기",
+        "소화기",
+        "인덕션",
+        "남녀공용",
+        "욕실용품"
+      ],
+      "roomViews": [
+        "바다전망(씨뷰)"
+      ],
+      "roomStructures": [
+        "원룸형"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "18:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "Y"
+      },
+      "images": [
+        {
+          "thumbnail": [
+            {
+              "id": "01a2a499-e2ab-7eab-a3e4-40e47a2f01e7",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/d1qEDaF0iL7x.jpg",
+              "sortOrder": 1,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "interior": [
+            {
+              "id": "01a2a499-e2ab-7f68-be51-5d772d576924",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/COTDaqPBjrf2.jpg",
+              "sortOrder": 2,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e2ac-7097-8536-25ddb533bd96",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/gnbFQyorDt8Z.jpg",
+              "sortOrder": 3,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e2ac-712f-933e-2ab999d3b6f7",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/JxznIXYlPZwo.jpg",
+              "sortOrder": 4,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e2ac-72a0-a157-d73fc8b1ff75",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/lTABG7HO2sEu.jpg",
+              "sortOrder": 5,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e2ac-7350-a973-bf79400608d6",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/V7QdBq3wSptF.jpg",
+              "sortOrder": 6,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 11
+    },
+    {
+      "id": "01a25ec3-1ff1-70a0-ada8-f90e6f32cd80",
+      "name": "온돌10평12(오션뷰,원룸형,랜덤배정)",
+      "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
+      "roomInfo": "",
+      "usageGuide": "",
+      "group": null,
+      "size": 33.06,
+      "baseOccupancy": 3,
+      "maxOccupancy": 4,
+      "totalRoomCount": {
+        "bedroom": 0,
+        "bathroom": 1,
+        "livingRoom": 0,
+        "ondol": 1,
+        "kitchen": 1
+      },
+      "bedTypes": [
+        "바닥침구"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "ondol",
+          "bedCount": {
+            "double": 0,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 3
+          }
+        }
+      ],
+      "amenities": [
+        "헤어드라이어",
+        "에어컨",
+        "TV",
+        "무선인터넷",
+        "취사시설/도구",
+        "전기밥솥",
+        "냉장고",
+        "전기포트",
+        "금연",
+        "화재 감지기",
+        "소화기",
+        "인덕션",
+        "남녀공용",
+        "욕실용품"
+      ],
+      "roomViews": [
+        "바다전망(씨뷰)"
+      ],
+      "roomStructures": [
+        "원룸형"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "18:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "Y"
+      },
+      "images": [
+        {
+          "thumbnail": [
+            {
+              "id": "01a2a499-e3e9-7a3b-8bdf-7e8ce4aa3135",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/qeE5RumZoyT2.jpg",
+              "sortOrder": 1,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "interior": [
+            {
+              "id": "01a2a499-e3e9-7a7c-8c78-a00075085eb5",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/IUqtdxnW1Mr4.jpg",
+              "sortOrder": 2,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e3e9-7ba9-9c38-25930e61268b",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/D08pZMsOq2Uj.jpg",
+              "sortOrder": 3,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e3e9-7cb9-9673-59d411d5d389",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/AnPmecBahrqx.jpg",
+              "sortOrder": 4,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e3e9-7d20-88dd-a2d26dccc653",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/39gAotwGzrUI.jpg",
+              "sortOrder": 5,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e3e9-7f59-9bd7-2bbbc452bc5b",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/i7TGR1JL2gtC.jpg",
+              "sortOrder": 6,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 12
+    },
+    {
+      "id": "01a25ec3-1b0a-7488-b77d-c3ea0aa0014e",
+      "name": "온돌10평13(오션뷰,원룸형,랜덤배정)",
+      "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
+      "roomInfo": "",
+      "usageGuide": "",
+      "group": null,
+      "size": 33.06,
+      "baseOccupancy": 3,
+      "maxOccupancy": 4,
+      "totalRoomCount": {
+        "bedroom": 0,
+        "bathroom": 1,
+        "livingRoom": 0,
+        "ondol": 1,
+        "kitchen": 1
+      },
+      "bedTypes": [
+        "바닥침구"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "ondol",
+          "bedCount": {
+            "double": 0,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 3
+          }
+        }
+      ],
+      "amenities": [
+        "헤어드라이어",
+        "에어컨",
+        "TV",
+        "무선인터넷",
+        "취사시설/도구",
+        "전기밥솥",
+        "냉장고",
+        "전기포트",
+        "금연",
+        "화재 감지기",
+        "소화기",
+        "인덕션",
+        "남녀공용",
+        "욕실용품"
+      ],
+      "roomViews": [
+        "바다전망(씨뷰)"
+      ],
+      "roomStructures": [
+        "원룸형"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "18:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "Y"
+      },
+      "images": [
+        {
+          "thumbnail": [
+            {
+              "id": "01a2a499-e587-7b93-aabe-c262bdb6a68b",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/Flf4UWQEj7sn.jpg",
+              "sortOrder": 1,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "interior": [
+            {
+              "id": "01a2a499-e587-7c15-bbdb-5b0e9ad8032a",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/8cehVD30xmAP.jpg",
+              "sortOrder": 2,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e587-7cd1-9c3d-601f66776d59",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/RxubgA8Dh5Ly.jpg",
+              "sortOrder": 3,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e587-7d1b-b0d4-0905c2b79840",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/qlTc4FykV2jt.jpg",
+              "sortOrder": 4,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e587-7da2-8357-fb0ed948a183",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/3UzP2BbRifHs.jpg",
+              "sortOrder": 5,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e587-7e17-9d11-c18575e86cc4",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/YDUQEs2TKJBy.jpg",
+              "sortOrder": 6,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 13
+    },
+    {
+      "id": "01a25ec3-1ebe-7264-ba45-bc45d6e8ca77",
+      "name": "온돌10평14(오션뷰,원룸형,랜덤배정)",
+      "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
+      "roomInfo": "",
+      "usageGuide": "",
+      "group": null,
+      "size": 33.06,
+      "baseOccupancy": 3,
+      "maxOccupancy": 4,
+      "totalRoomCount": {
+        "bedroom": 0,
+        "bathroom": 1,
+        "livingRoom": 0,
+        "ondol": 1,
+        "kitchen": 1
+      },
+      "bedTypes": [
+        "바닥침구"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "ondol",
+          "bedCount": {
+            "double": 0,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 3
+          }
+        }
+      ],
+      "amenities": [
+        "헤어드라이어",
+        "에어컨",
+        "TV",
+        "무선인터넷",
+        "취사시설/도구",
+        "전기밥솥",
+        "냉장고",
+        "전기포트",
+        "금연",
+        "화재 감지기",
+        "소화기",
+        "인덕션",
+        "남녀공용",
+        "욕실용품"
+      ],
+      "roomViews": [
+        "바다전망(씨뷰)"
+      ],
+      "roomStructures": [
+        "원룸형"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "18:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "Y"
+      },
+      "images": [
+        {
+          "thumbnail": [
+            {
+              "id": "01a2a499-e6f9-7ae7-8bf0-20a189a72f85",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/9BSA6oEkJyz8.jpg",
+              "sortOrder": 1,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "interior": [
+            {
+              "id": "01a2a499-e6f9-7f48-a04e-6bfdc5182495",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/8dxkDeYtGAL0.jpg",
+              "sortOrder": 2,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e6fa-70a3-acd1-0980e0eb1ce8",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/C2BKdy7nkb0f.jpg",
+              "sortOrder": 3,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e6fa-70f3-b078-cd449f077114",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/ub7cWoYPXk0O.jpg",
+              "sortOrder": 4,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e6fa-71e0-89a1-854e24f896cc",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/rm56xCMgOkDb.jpg",
+              "sortOrder": 5,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e6fa-72e3-845d-7f92c0fc4344",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/ce94Z2jdYpQS.jpg",
+              "sortOrder": 6,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 14
+    },
+    {
+      "id": "01a25ec3-20a6-79b6-9948-1f9c8a57a052",
+      "name": "온돌10평15(오션뷰,원룸형,랜덤배정)",
+      "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
+      "roomInfo": "",
+      "usageGuide": "",
+      "group": null,
+      "size": 33.06,
+      "baseOccupancy": 3,
+      "maxOccupancy": 4,
+      "totalRoomCount": {
+        "bedroom": 0,
+        "bathroom": 1,
+        "livingRoom": 0,
+        "ondol": 1,
+        "kitchen": 1
+      },
+      "bedTypes": [
+        "바닥침구"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "ondol",
+          "bedCount": {
+            "double": 0,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 3
+          }
+        }
+      ],
+      "amenities": [
+        "헤어드라이어",
+        "에어컨",
+        "TV",
+        "무선인터넷",
+        "취사시설/도구",
+        "전기밥솥",
+        "냉장고",
+        "전기포트",
+        "금연",
+        "화재 감지기",
+        "소화기",
+        "인덕션",
+        "남녀공용",
+        "욕실용품"
+      ],
+      "roomViews": [
+        "바다전망(씨뷰)"
+      ],
+      "roomStructures": [
+        "원룸형"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "18:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "Y"
+      },
+      "images": [
+        {
+          "thumbnail": [
+            {
+              "id": "01a2a499-e4ec-78dc-891f-8b67f9901936",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/Yvns4XaHkGl8.jpg",
+              "sortOrder": 1,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "interior": [
+            {
+              "id": "01a2a499-e4ec-7981-9281-fe4336f43bb7",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/VpsWg1G7iZbY.jpg",
+              "sortOrder": 2,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e4ec-7a49-b303-bb70af202b88",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/V5bWKuwk6HAo.jpg",
+              "sortOrder": 3,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e4ec-7a86-a5c8-f1de11fa4c0e",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/DU3kVcKwTSOY.jpg",
+              "sortOrder": 4,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e4ec-7b60-809b-32b1872e4452",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/1oQUAmS2Xqf0.jpg",
+              "sortOrder": 5,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e4ec-7e67-8af6-617cfb6d774e",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/inqY8mhMj2PG.jpg",
+              "sortOrder": 6,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 15
+    },
+    {
+      "id": "01a25ec3-1b7a-7f47-a19a-e61c07e25a0e",
+      "name": "온돌10평16(오션뷰,원룸형,랜덤배정)",
+      "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
+      "roomInfo": "",
+      "usageGuide": "",
+      "group": null,
+      "size": 33.06,
+      "baseOccupancy": 3,
+      "maxOccupancy": 4,
+      "totalRoomCount": {
+        "bedroom": 0,
+        "bathroom": 1,
+        "livingRoom": 0,
+        "ondol": 1,
+        "kitchen": 1
+      },
+      "bedTypes": [
+        "바닥침구"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "ondol",
+          "bedCount": {
+            "double": 0,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 3
+          }
+        }
+      ],
+      "amenities": [
+        "헤어드라이어",
+        "에어컨",
+        "TV",
+        "무선인터넷",
+        "취사시설/도구",
+        "전기밥솥",
+        "냉장고",
+        "전기포트",
+        "금연",
+        "화재 감지기",
+        "소화기",
+        "인덕션",
+        "남녀공용",
+        "욕실용품"
+      ],
+      "roomViews": [
+        "바다전망(씨뷰)"
+      ],
+      "roomStructures": [
+        "원룸형"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "18:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "Y"
+      },
+      "images": [
+        {
+          "thumbnail": [
+            {
+              "id": "01a2a499-e5cc-7bed-8db1-66d4c42ce8bb",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/KEZ4zSHq3asA.jpg",
+              "sortOrder": 1,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "interior": [
+            {
+              "id": "01a2a499-e5cc-7d96-a501-181a47b4c4fd",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/cKWDxSHEv2Vp.jpg",
+              "sortOrder": 2,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e5cc-7e01-a469-ba69328d272a",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/tloFW7jJMnTD.jpg",
+              "sortOrder": 3,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e5cc-7e46-9bac-e497bc3892e2",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/BkVQht8UmAiz.jpg",
+              "sortOrder": 4,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e5cc-7e8a-aa36-4a6f63517485",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/ZWlTvb5InXJj.jpg",
+              "sortOrder": 5,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e5cc-7ebf-9581-b2d7a4afd8a7",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/m1NYUBWAXyxi.jpg",
+              "sortOrder": 6,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 16
+    },
+    {
+      "id": "01a25ec3-1bfb-7da1-b581-4b920728607d",
+      "name": "온돌10평17(오션뷰,원룸형,랜덤배정)",
+      "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
+      "roomInfo": "",
+      "usageGuide": "",
+      "group": null,
+      "size": 33.06,
+      "baseOccupancy": 3,
+      "maxOccupancy": 4,
+      "totalRoomCount": {
+        "bedroom": 0,
+        "bathroom": 1,
+        "livingRoom": 0,
+        "ondol": 1,
+        "kitchen": 1
+      },
+      "bedTypes": [
+        "바닥침구"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "ondol",
+          "bedCount": {
+            "double": 0,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 3
+          }
+        }
+      ],
+      "amenities": [
+        "헤어드라이어",
+        "에어컨",
+        "TV",
+        "무선인터넷",
+        "취사시설/도구",
+        "전기밥솥",
+        "냉장고",
+        "전기포트",
+        "금연",
+        "화재 감지기",
+        "소화기",
+        "인덕션",
+        "남녀공용",
+        "욕실용품"
+      ],
+      "roomViews": [
+        "바다전망(씨뷰)"
+      ],
+      "roomStructures": [
+        "원룸형"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "18:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "Y"
+      },
+      "images": [
+        {
+          "thumbnail": [
+            {
+              "id": "01a2a499-e744-7db0-8525-a9457b98f574",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/twjEAq2kLClu.jpg",
+              "sortOrder": 1,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "interior": [
+            {
+              "id": "01a2a499-e745-717e-b8b2-49a62be13c31",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/1ACpBUEY9WHf.jpg",
+              "sortOrder": 2,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e745-71b3-8c45-9debdaef2367",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/EoYRCMJPhsy4.jpg",
+              "sortOrder": 3,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e745-729c-b561-1d0475e6c162",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/FYPOAnvtiq86.jpg",
+              "sortOrder": 4,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e745-72ed-912f-3f9f8629297f",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/3YSGdrya4zQj.jpg",
+              "sortOrder": 5,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e745-7394-bb40-77402e1bcaf1",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/R1JBYMW0cXGb.jpg",
+              "sortOrder": 6,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e745-7441-a967-3bdc1a182f57",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/zgSMy9oLUKd2.jpg",
+              "sortOrder": 7,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 17
+    },
+    {
+      "id": "01a25ec3-1e3b-787d-9cce-2d6109f4663d",
+      "name": "온돌10평18(오션뷰,원룸형,랜덤배정)",
+      "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
+      "roomInfo": "",
+      "usageGuide": "",
+      "group": null,
+      "size": 33.06,
+      "baseOccupancy": 3,
+      "maxOccupancy": 4,
+      "totalRoomCount": {
+        "bedroom": 0,
+        "bathroom": 1,
+        "livingRoom": 0,
+        "ondol": 1,
+        "kitchen": 1
+      },
+      "bedTypes": [
+        "바닥침구"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "ondol",
+          "bedCount": {
+            "double": 0,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 3
+          }
+        }
+      ],
+      "amenities": [
+        "헤어드라이어",
+        "에어컨",
+        "TV",
+        "무선인터넷",
+        "취사시설/도구",
+        "전기밥솥",
+        "냉장고",
+        "전기포트",
+        "금연",
+        "화재 감지기",
+        "소화기",
+        "인덕션",
+        "남녀공용",
+        "욕실용품"
+      ],
+      "roomViews": [
+        "바다전망(씨뷰)"
+      ],
+      "roomStructures": [
+        "원룸형"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "18:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "Y"
+      },
+      "images": [
+        {
+          "thumbnail": [
+            {
+              "id": "01a2a499-e542-7f95-a2b8-386417375093",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/pNeXkcuA2xOz.jpg",
+              "sortOrder": 1,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "interior": [
+            {
+              "id": "01a2a499-e543-706b-a739-4d26f2996b6f",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/8KLhUjkP0SCn.jpg",
+              "sortOrder": 2,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e543-7092-bbfd-6e19faa747ec",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/dJ0N2IfvjsLm.jpg",
+              "sortOrder": 3,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e543-70fa-8eb6-114649a0ec68",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/0N2XTnHw1hYy.jpg",
+              "sortOrder": 4,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e543-711c-b4c8-6d626e61655c",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/oJi4RwAtFYMd.jpg",
+              "sortOrder": 5,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e543-715b-96cd-c6f22637c78d",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/GUamnhfXFJI0.jpg",
+              "sortOrder": 6,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e543-71a9-be35-e4547531c02b",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/zRaA7LMrltY2.jpg",
+              "sortOrder": 7,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 18
+    },
+    {
+      "id": "01a25ec3-2101-7517-8ff0-cc03c233e79c",
+      "name": "온돌10평19(오션뷰,원룸형,랜덤배정)",
+      "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
+      "roomInfo": "",
+      "usageGuide": "",
+      "group": null,
+      "size": 33.06,
+      "baseOccupancy": 3,
+      "maxOccupancy": 4,
+      "totalRoomCount": {
+        "bedroom": 0,
+        "bathroom": 1,
+        "livingRoom": 0,
+        "ondol": 1,
+        "kitchen": 1
+      },
+      "bedTypes": [
+        "바닥침구"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "ondol",
+          "bedCount": {
+            "double": 0,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 3
+          }
+        }
+      ],
+      "amenities": [
+        "헤어드라이어",
+        "에어컨",
+        "TV",
+        "무선인터넷",
+        "취사시설/도구",
+        "전기밥솥",
+        "냉장고",
+        "전기포트",
+        "금연",
+        "화재 감지기",
+        "소화기",
+        "인덕션",
+        "남녀공용",
+        "욕실용품"
+      ],
+      "roomViews": [
+        "바다전망(씨뷰)"
+      ],
+      "roomStructures": [
+        "원룸형"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "18:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "Y"
+      },
+      "images": [
+        {
+          "thumbnail": [
+            {
+              "id": "01a2a499-e79a-78ac-89b3-6f7d2823bb1f",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/WzfnVSXBPle2.jpg",
+              "sortOrder": 1,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "interior": [
+            {
+              "id": "01a2a499-e79a-798a-9b97-3b44a789d5d0",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/jmoShEa42JiV.jpg",
+              "sortOrder": 2,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e79a-7a03-8296-8afffb23bc95",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/eLUuvMZrDiJG.jpg",
+              "sortOrder": 3,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e79a-7a4f-9a41-f6ac5cc5cc03",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/mIoLnY89DPkG.jpg",
+              "sortOrder": 4,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e79a-7b33-99ec-83922cffe173",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/tDzXSYKI1q43.jpg",
+              "sortOrder": 5,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e79a-7b67-8ca9-8a3a74fa581d",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/uY047SKsyj8t.jpg",
+              "sortOrder": 6,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 19
+    },
+    {
+      "id": "01a25ec3-1f93-7039-a669-c7428f1a4298",
+      "name": "온돌10평20(오션뷰,원룸형,랜덤배정)",
+      "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
+      "roomInfo": "",
+      "usageGuide": "",
+      "group": null,
+      "size": 33.06,
+      "baseOccupancy": 3,
+      "maxOccupancy": 4,
+      "totalRoomCount": {
+        "bedroom": 0,
+        "bathroom": 1,
+        "livingRoom": 0,
+        "ondol": 1,
+        "kitchen": 1
+      },
+      "bedTypes": [
+        "바닥침구"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "ondol",
+          "bedCount": {
+            "double": 0,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 3
+          }
+        }
+      ],
+      "amenities": [
+        "헤어드라이어",
+        "에어컨",
+        "TV",
+        "무선인터넷",
+        "취사시설/도구",
+        "전기밥솥",
+        "냉장고",
+        "전기포트",
+        "금연",
+        "화재 감지기",
+        "소화기",
+        "인덕션",
+        "남녀공용",
+        "욕실용품"
+      ],
+      "roomViews": [
+        "바다전망(씨뷰)"
+      ],
+      "roomStructures": [
+        "원룸형"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "18:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "Y"
+      },
+      "images": [
+        {
+          "thumbnail": [
+            {
+              "id": "01a2a499-e663-7599-9138-3563d640fe96",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/TraXfsmlHJ0B.jpg",
+              "sortOrder": 1,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "interior": [
+            {
+              "id": "01a2a499-e663-75ea-bcb2-ab599f282589",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/9HUnuvBFADKI.jpg",
+              "sortOrder": 2,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e663-76b4-8548-becccfd0d4ce",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/1ByMm6tc3Ifp.jpg",
+              "sortOrder": 3,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e663-76e6-92c8-8e3392a2d8da",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/gsJf1upUFNxA.jpg",
+              "sortOrder": 4,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e663-773c-a134-f84bb11dcb1d",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/1NAzga5OkVLd.jpg",
+              "sortOrder": 5,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e663-7928-8653-96cb817c25e4",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/RWZianbYCE7s.jpg",
+              "sortOrder": 6,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 20
+    },
+    {
+      "id": "01a25ec3-2048-7e19-801d-e4f7aca0caa9",
+      "name": "침실10평1(오션뷰,원룸형,랜덤배정)",
+      "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
+      "roomInfo": "",
+      "usageGuide": "",
+      "group": null,
+      "size": 33.06,
+      "baseOccupancy": 2,
+      "maxOccupancy": 3,
+      "totalRoomCount": {
+        "bedroom": 1,
+        "bathroom": 1,
+        "livingRoom": 0,
+        "ondol": 0,
+        "kitchen": 1
+      },
+      "bedTypes": [
+        "더블 베드"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "bedroom",
+          "bedCount": {
+            "double": 1,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 0
+          }
+        }
+      ],
+      "amenities": [
+        "헤어드라이어",
+        "에어컨",
+        "TV",
+        "무선인터넷",
+        "취사시설/도구",
+        "전기밥솥",
+        "냉장고",
+        "전기포트",
+        "테라스",
+        "금연",
+        "화재 감지기",
+        "소화기",
+        "인덕션",
+        "남녀공용",
+        "욕실용품"
+      ],
+      "roomViews": [
+        "바다전망(씨뷰)"
+      ],
+      "roomStructures": [
+        "원룸형"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "18:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "Y"
+      },
+      "images": [
+        {
+          "thumbnail": [
+            {
+              "id": "01a2a499-e6ae-7567-884a-c67b3017fb0c",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/GYbAQcMyHXwn.jpg",
+              "sortOrder": 1,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "interior": [
+            {
+              "id": "01a2a499-e6ae-760c-99e2-e4d7f9b8728d",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/DHeYKwalCfhN.jpg",
+              "sortOrder": 2,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e6ae-7668-8abc-fc867e49eae8",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/5jI2ndXFgbk8.jpg",
+              "sortOrder": 3,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e6ae-76b1-b7bf-8d5bf0d88969",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/JX2DeZ8GhI9k.jpg",
+              "sortOrder": 4,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e6ae-76f6-b8b8-ac41c47b74e0",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/nl24NshXMCxF.jpg",
+              "sortOrder": 5,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e6ae-775b-bc3c-94e43d553928",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/rAv5LCgtGmE6.jpg",
+              "sortOrder": 6,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e6ae-77c5-958c-50aebb0db5cc",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/ZXOF7uj8YVat.jpg",
+              "sortOrder": 7,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e6ae-78c8-98a9-33862fa9064a",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/kKhN05aQDPzA.jpg",
+              "sortOrder": 8,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 21
+    },
+    {
+      "id": "01a25ec3-1c58-7cbf-bee3-81e556d6c4be",
+      "name": "침실10평2(오션뷰,원룸형,랜덤배정)",
+      "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
+      "roomInfo": "",
+      "usageGuide": "",
+      "group": null,
+      "size": 33.06,
+      "baseOccupancy": 2,
+      "maxOccupancy": 3,
+      "totalRoomCount": {
+        "bedroom": 1,
+        "bathroom": 1,
+        "livingRoom": 0,
+        "ondol": 0,
+        "kitchen": 1
+      },
+      "bedTypes": [
+        "더블 베드"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "bedroom",
+          "bedCount": {
+            "double": 1,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 0
+          }
+        }
+      ],
+      "amenities": [
+        "헤어드라이어",
+        "에어컨",
+        "TV",
+        "무선인터넷",
+        "취사시설/도구",
+        "전기밥솥",
+        "냉장고",
+        "전기포트",
+        "테라스",
+        "금연",
+        "화재 감지기",
+        "소화기",
+        "인덕션",
+        "남녀공용",
+        "욕실용품"
+      ],
+      "roomViews": [
+        "바다전망(씨뷰)"
+      ],
+      "roomStructures": [
+        "원룸형"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "18:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "Y"
+      },
+      "images": [
+        {
+          "thumbnail": [
+            {
+              "id": "01a2a499-e95a-76f2-9e8a-288921d5b11b",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/IeBG1qoKtT9L.jpg",
+              "sortOrder": 1,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "interior": [
+            {
+              "id": "01a2a499-e95a-7949-a641-ff04cae995ea",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/Tn29adI7PL0C.jpg",
+              "sortOrder": 2,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e95a-79a4-bee9-c3ef75301411",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/NxoTLCA3wF71.jpg",
+              "sortOrder": 3,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e95a-79e7-92bb-23f544644981",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/fNGP4zLxCskc.jpg",
+              "sortOrder": 4,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e95a-7a46-9649-2ad38be57393",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/HyCueIRK2wpJ.jpg",
+              "sortOrder": 5,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e95a-7ab2-bcf2-58c7608b77b2",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/DkA8T6WutcFX.jpg",
+              "sortOrder": 6,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e95a-7b11-b60d-16c65da7411c",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/ZI5Pu6tO2Xch.jpg",
+              "sortOrder": 7,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e95a-7b4e-a7e5-17f9d9706d6a",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/1RBZ0xbuKoWm.jpg",
+              "sortOrder": 8,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 22
+    },
+    {
+      "id": "01a25ec3-1d5e-760a-98c1-c43f76ea9292",
+      "name": "침실10평3(오션뷰,원룸형,랜덤배정)",
+      "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
+      "roomInfo": "",
+      "usageGuide": "",
+      "group": null,
+      "size": 33.06,
+      "baseOccupancy": 2,
+      "maxOccupancy": 3,
+      "totalRoomCount": {
+        "bedroom": 1,
+        "bathroom": 1,
+        "livingRoom": 0,
+        "ondol": 0,
+        "kitchen": 1
+      },
+      "bedTypes": [
+        "더블 베드"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "bedroom",
+          "bedCount": {
+            "double": 1,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 0
+          }
+        }
+      ],
+      "amenities": [
+        "헤어드라이어",
+        "에어컨",
+        "TV",
+        "무선인터넷",
+        "취사시설/도구",
+        "전기밥솥",
+        "냉장고",
+        "전기포트",
+        "테라스",
+        "금연",
+        "화재 감지기",
+        "소화기",
+        "인덕션",
+        "남녀공용",
+        "욕실용품"
+      ],
+      "roomViews": [
+        "바다전망(씨뷰)"
+      ],
+      "roomStructures": [
+        "원룸형"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "18:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "Y"
+      },
+      "images": [
+        {
+          "thumbnail": [
+            {
+              "id": "01a2a499-e60f-7dfd-acec-b1469d759deb",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/ptYPh4aX068D.jpg",
+              "sortOrder": 1,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "interior": [
+            {
+              "id": "01a2a499-e610-70e4-afa6-7748bb85b6f9",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/avGABJjs6tre.jpg",
+              "sortOrder": 2,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e610-734e-b173-bde29fb172c9",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/4a073WEOwU8Z.jpg",
+              "sortOrder": 3,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e610-7453-963a-3548262f5bbd",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/1s0GjVflzai2.jpg",
+              "sortOrder": 4,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e610-74dd-ae73-2f2a5a0fdb02",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/BlPZqwENjYxu.jpg",
+              "sortOrder": 5,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e610-757c-a00d-1545d4bb3d84",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/iSfHZ8TGxl1U.jpg",
+              "sortOrder": 6,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e610-75fd-8015-4a94ec3dcf3a",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/azsYORlDMwXP.jpg",
+              "sortOrder": 7,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e610-78f5-8e2c-b7acda647874",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/oiH7c3u6NTAv.jpg",
+              "sortOrder": 8,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 23
+    },
+    {
+      "id": "01a25ec3-1cab-7145-954f-0efacd500e8b",
+      "name": "침실10평4(오션뷰,원룸형,랜덤배정)",
+      "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
+      "roomInfo": "",
+      "usageGuide": "",
+      "group": null,
+      "size": 33.06,
+      "baseOccupancy": 2,
+      "maxOccupancy": 3,
+      "totalRoomCount": {
+        "bedroom": 1,
+        "bathroom": 1,
+        "livingRoom": 0,
+        "ondol": 0,
+        "kitchen": 1
+      },
+      "bedTypes": [
+        "더블 베드"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "bedroom",
+          "bedCount": {
+            "double": 1,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 0
+          }
+        }
+      ],
+      "amenities": [
+        "헤어드라이어",
+        "에어컨",
+        "TV",
+        "무선인터넷",
+        "취사시설/도구",
+        "전기밥솥",
+        "냉장고",
+        "전기포트",
+        "테라스",
+        "금연",
+        "화재 감지기",
+        "소화기",
+        "인덕션",
+        "남녀공용",
+        "욕실용품"
+      ],
+      "roomViews": [
+        "바다전망(씨뷰)"
+      ],
+      "roomStructures": [
+        "원룸형"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "18:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "Y"
+      },
+      "images": [
+        {
+          "thumbnail": [
+            {
+              "id": "01a2a499-ee5f-7d38-90c6-6ebd9d321cf9",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/9CMJAxlNgT4f.jpg",
+              "sortOrder": 1,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "interior": [
+            {
+              "id": "01a2a499-ee60-7064-b6d7-c947a761e9f8",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/x1c3N80bqDEj.jpg",
+              "sortOrder": 2,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-ee60-70b8-a955-28b514184557",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/uO9Fh0wvXdnK.jpg",
+              "sortOrder": 3,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-ee60-7153-a3f0-bf046fada691",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/uaUW5x7owZY0.jpg",
+              "sortOrder": 4,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-ee60-729c-8bf3-fcddcdd1e330",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/SlGVwzj396cT.jpg",
+              "sortOrder": 5,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-ee60-7351-b727-ec8f13892ad4",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/DcJXAYgrqzGZ.jpg",
+              "sortOrder": 6,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-ee60-73e7-9281-3c065730c441",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/JCbhEOqiQSev.jpg",
+              "sortOrder": 7,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-ee60-74af-8161-3d692edf8c02",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/7uaDBAliI6J5.jpg",
+              "sortOrder": 8,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 24
+    },
+    {
+      "id": "01a25ec3-1cfa-7ba1-a34d-b62dd571b076",
+      "name": "침실10평5(오션뷰,원룸형,랜덤배정)",
+      "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
+      "roomInfo": "",
+      "usageGuide": "",
+      "group": null,
+      "size": 33.06,
+      "baseOccupancy": 2,
+      "maxOccupancy": 3,
+      "totalRoomCount": {
+        "bedroom": 1,
+        "bathroom": 1,
+        "livingRoom": 0,
+        "ondol": 0,
+        "kitchen": 1
+      },
+      "bedTypes": [
+        "더블 베드"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "bedroom",
+          "bedCount": {
+            "double": 1,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 0
+          }
+        }
+      ],
+      "amenities": [
+        "헤어드라이어",
+        "에어컨",
+        "TV",
+        "무선인터넷",
+        "취사시설/도구",
+        "전기밥솥",
+        "냉장고",
+        "전기포트",
+        "테라스",
+        "금연",
+        "화재 감지기",
+        "소화기",
+        "인덕션",
+        "남녀공용",
+        "욕실용품"
+      ],
+      "roomViews": [
+        "바다전망(씨뷰)"
+      ],
+      "roomStructures": [
+        "원룸형"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "18:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "Y"
+      },
+      "images": [
+        {
+          "thumbnail": [
+            {
+              "id": "01a2a499-e9a3-794f-891c-b6b27f13dd43",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/K2fLqd8MIelx.jpg",
+              "sortOrder": 1,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "interior": [
+            {
+              "id": "01a2a499-e9a3-7b53-a224-1202efb6ef46",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/cACD6pgYb5hz.jpg",
+              "sortOrder": 2,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e9a3-7bbb-8537-fb47f33bdd0f",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/GJ5ry9AxcKaf.jpg",
+              "sortOrder": 3,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e9a3-7c61-8908-d3acbec2735f",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/NEtenPH7o39k.jpg",
+              "sortOrder": 4,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e9a3-7cf8-ab57-6dbc296691be",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/KkipgX4PqmcE.jpg",
+              "sortOrder": 5,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e9a3-7d32-a0f2-c5128e7dd6c8",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/vHAOmh1zPMfj.jpg",
+              "sortOrder": 6,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e9a3-7d76-a84f-c968fa696695",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/CotrT4ZgFeaL.jpg",
+              "sortOrder": 7,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e9a3-7db1-a14d-3171b9c4f59a",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/TKPgVGO1BtQ2.jpg",
+              "sortOrder": 8,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 25
+    },
+    {
+      "id": "01a25ec3-2316-718b-9a44-543e5082e21e",
+      "name": "침실10평6(오션뷰,원룸형,랜덤배정)",
+      "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
+      "roomInfo": "",
+      "usageGuide": "",
+      "group": null,
+      "size": 33.06,
+      "baseOccupancy": 2,
+      "maxOccupancy": 3,
+      "totalRoomCount": {
+        "bedroom": 1,
+        "bathroom": 1,
+        "livingRoom": 0,
+        "ondol": 0,
+        "kitchen": 1
+      },
+      "bedTypes": [
+        "더블 베드"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "bedroom",
+          "bedCount": {
+            "double": 1,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 0
+          }
+        }
+      ],
+      "amenities": [
+        "헤어드라이어",
+        "에어컨",
+        "TV",
+        "무선인터넷",
+        "취사시설/도구",
+        "전기밥솥",
+        "냉장고",
+        "전기포트",
+        "테라스",
+        "금연",
+        "화재 감지기",
+        "소화기",
+        "인덕션",
+        "남녀공용",
+        "욕실용품"
+      ],
+      "roomViews": [
+        "바다전망(씨뷰)"
+      ],
+      "roomStructures": [
+        "원룸형"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "18:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "Y"
+      },
+      "images": [
+        {
+          "thumbnail": [
+            {
+              "id": "01a2a499-e8d3-7621-a8cc-8e686a520ca1",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/BnFXjJyfzxar.jpg",
+              "sortOrder": 1,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "interior": [
+            {
+              "id": "01a2a499-e8d3-7977-9c02-4e242c902709",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/74JItXk92vPb.jpg",
+              "sortOrder": 2,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e8d3-7a01-b073-ff2a742be439",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/Vc1WxoeKhpH4.jpg",
+              "sortOrder": 3,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e8d3-7a1e-b124-8c43901e75c5",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/sir3IAjknlCG.jpg",
+              "sortOrder": 4,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e8d3-7a7c-b67a-e81e7394edb9",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/MciNb8xjuPCQ.jpg",
+              "sortOrder": 5,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e8d3-7a9a-9d61-69b25a7a4575",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/RXQ3w24JnAHq.jpg",
+              "sortOrder": 6,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e8d3-7af3-afb2-ebdbb3e7f43d",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/eQ4Y3MGX5LDC.jpg",
+              "sortOrder": 7,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e8d3-7b0d-b644-6caf8e92c903",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/kbHjW6TZRSo7.jpg",
+              "sortOrder": 8,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 26
+    },
+    {
+      "id": "01a25ec3-220d-75bf-82ef-0e32ca947472",
+      "name": "침실10평7(오션뷰,원룸형,랜덤배정)",
+      "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
+      "roomInfo": "",
+      "usageGuide": "",
+      "group": null,
+      "size": 33.06,
+      "baseOccupancy": 2,
+      "maxOccupancy": 3,
+      "totalRoomCount": {
+        "bedroom": 1,
+        "bathroom": 1,
+        "livingRoom": 0,
+        "ondol": 0,
+        "kitchen": 1
+      },
+      "bedTypes": [
+        "더블 베드"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "bedroom",
+          "bedCount": {
+            "double": 1,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 0
+          }
+        }
+      ],
+      "amenities": [
+        "헤어드라이어",
+        "에어컨",
+        "TV",
+        "무선인터넷",
+        "취사시설/도구",
+        "전기밥솥",
+        "냉장고",
+        "전기포트",
+        "테라스",
+        "금연",
+        "화재 감지기",
+        "소화기",
+        "인덕션",
+        "남녀공용",
+        "욕실용품"
+      ],
+      "roomViews": [
+        "바다전망(씨뷰)"
+      ],
+      "roomStructures": [
+        "원룸형"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "18:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "Y"
+      },
+      "images": [
+        {
+          "thumbnail": [
+            {
+              "id": "01a2a499-e9f0-753d-9281-cc7a7bf05a92",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/jbl6IZHo2W0u.jpg",
+              "sortOrder": 1,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "interior": [
+            {
+              "id": "01a2a499-e9f0-75dd-97e7-ebc822dd5a2e",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/bygAfvnDrexS.jpg",
+              "sortOrder": 2,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e9f0-76f9-ba01-0a00c721d2c9",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/Vg3FYu608L7f.jpg",
+              "sortOrder": 3,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e9f0-7723-8811-8944df9284c4",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/RHYMhe82sQ0n.jpg",
+              "sortOrder": 4,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e9f3-7576-9758-df9a3bf8a5a3",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/NagkjeGvmVhb.jpg",
+              "sortOrder": 5,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e9f3-7698-848c-e604eba509aa",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/Vnsr2C6e0kjA.jpg",
+              "sortOrder": 6,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e9f3-7752-bd0c-4dfbe5bb6e5a",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/yW4xjAg1EKve.jpg",
+              "sortOrder": 7,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e9f3-77d7-a603-2f485ba70f29",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/Q3CETnm8AMzr.jpg",
+              "sortOrder": 8,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 27
+    },
+    {
+      "id": "01a25ec3-245d-7f89-9550-917990dbb000",
+      "name": "침실10평8(오션뷰,원룸형,랜덤배정)",
+      "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
+      "roomInfo": "",
+      "usageGuide": "",
+      "group": null,
+      "size": 33.06,
+      "baseOccupancy": 2,
+      "maxOccupancy": 3,
+      "totalRoomCount": {
+        "bedroom": 1,
+        "bathroom": 1,
+        "livingRoom": 0,
+        "ondol": 0,
+        "kitchen": 1
+      },
+      "bedTypes": [
+        "더블 베드"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "bedroom",
+          "bedCount": {
+            "double": 1,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 0
+          }
+        }
+      ],
+      "amenities": [
+        "헤어드라이어",
+        "에어컨",
+        "TV",
+        "무선인터넷",
+        "취사시설/도구",
+        "전기밥솥",
+        "냉장고",
+        "전기포트",
+        "테라스",
+        "금연",
+        "화재 감지기",
+        "소화기",
+        "인덕션",
+        "남녀공용",
+        "욕실용품"
+      ],
+      "roomViews": [
+        "바다전망(씨뷰)"
+      ],
+      "roomStructures": [
+        "원룸형"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "18:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "Y"
+      },
+      "images": [
+        {
+          "thumbnail": [
+            {
+              "id": "01a2a499-e91a-7df5-aaf5-c27fc18a773a",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/YZAS9NczBDP4.jpg",
+              "sortOrder": 1,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "interior": [
+            {
+              "id": "01a2a499-e91a-7ef6-bd14-0463811f15f3",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/Fqhan93CsDXN.jpg",
+              "sortOrder": 2,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e91a-7f1b-8e34-d9a2ab97d80e",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/98QK2Fi1EmLT.jpg",
+              "sortOrder": 3,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e91a-7f89-8fa2-1f776b84719e",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/XihLbBlafWcm.jpg",
+              "sortOrder": 4,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e91a-7fd6-8af3-b93c14d59178",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/VUfrmBN6Qj8u.jpg",
+              "sortOrder": 5,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e91b-701c-854a-b8ad78db47e0",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/6a1kEfpZhOW9.jpg",
+              "sortOrder": 6,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e91b-70ed-b2b2-20a89402203d",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/J8XNDOHMyYW0.jpg",
+              "sortOrder": 7,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-e91b-71cb-8ce7-136de249669e",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/LpEmCuveM6Yr.jpg",
+              "sortOrder": 8,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 28
+    },
+    {
+      "id": "01a25ec3-21b5-72f1-bf25-b8cbeaf48228",
+      "name": "침실10평9(오션뷰,원룸형,랜덤배정)",
+      "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
+      "roomInfo": "",
+      "usageGuide": "",
+      "group": null,
+      "size": 33.06,
+      "baseOccupancy": 2,
+      "maxOccupancy": 3,
+      "totalRoomCount": {
+        "bedroom": 1,
+        "bathroom": 1,
+        "livingRoom": 0,
+        "ondol": 0,
+        "kitchen": 1
+      },
+      "bedTypes": [
+        "더블 베드"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "bedroom",
+          "bedCount": {
+            "double": 1,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 0
+          }
+        }
+      ],
+      "amenities": [
+        "헤어드라이어",
+        "에어컨",
+        "TV",
+        "무선인터넷",
+        "취사시설/도구",
+        "전기밥솥",
+        "냉장고",
+        "전기포트",
+        "테라스",
+        "금연",
+        "화재 감지기",
+        "소화기",
+        "인덕션",
+        "남녀공용",
+        "욕실용품"
+      ],
+      "roomViews": [
+        "바다전망(씨뷰)"
+      ],
+      "roomStructures": [
+        "원룸형"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "18:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "Y"
+      },
+      "images": [
+        {
+          "thumbnail": [
+            {
+              "id": "01a2a499-ea46-7e0c-9f0e-eebd8e966f23",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/OL8ZjAtqwQHe.jpg",
+              "sortOrder": 1,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "interior": [
+            {
+              "id": "01a2a499-ea47-7155-9149-9b30aafd903a",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/9NLWt4XjHTKe.jpg",
+              "sortOrder": 2,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-ea47-7286-9b0b-e03234a01bbe",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/SkPD34VBixWl.jpg",
+              "sortOrder": 3,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-ea47-72b3-acc1-08d13a46a599",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/Txsu6z9ZgcR1.jpg",
+              "sortOrder": 4,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-ea47-72f9-81ab-c4c9b02235e0",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/6FYodHUaM1fI.jpg",
+              "sortOrder": 5,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-ea47-7346-9c74-31c5faebf310",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/93bg87lAKX6F.jpg",
+              "sortOrder": 6,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-ea47-7431-9aa2-b9eb60b25784",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/TnbkIlGoCmAL.jpg",
+              "sortOrder": 7,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-ea47-749f-8872-aef677869b92",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/Y1KzdvhSqAM3.jpg",
+              "sortOrder": 8,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 29
+    },
+    {
+      "id": "01a25ec3-22c1-7e32-9e75-dbacb14bdc7c",
+      "name": "침실10평10(오션뷰,원룸형,랜덤배정)",
+      "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
+      "roomInfo": "",
+      "usageGuide": "",
+      "group": null,
+      "size": 33.06,
+      "baseOccupancy": 2,
+      "maxOccupancy": 3,
+      "totalRoomCount": {
+        "bedroom": 1,
+        "bathroom": 1,
+        "livingRoom": 0,
+        "ondol": 0,
+        "kitchen": 1
+      },
+      "bedTypes": [
+        "더블 베드"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "bedroom",
+          "bedCount": {
+            "double": 1,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 0
+          }
+        }
+      ],
+      "amenities": [
+        "헤어드라이어",
+        "에어컨",
+        "TV",
+        "무선인터넷",
+        "취사시설/도구",
+        "전기밥솥",
+        "냉장고",
+        "전기포트",
+        "테라스",
+        "금연",
+        "화재 감지기",
+        "소화기",
+        "인덕션",
+        "남녀공용",
+        "욕실용품"
+      ],
+      "roomViews": [
+        "바다전망(씨뷰)"
+      ],
+      "roomStructures": [
+        "원룸형"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "18:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "Y"
+      },
+      "images": [
+        {
+          "thumbnail": [
+            {
+              "id": "01a2a499-ea89-7aaa-ac0e-129dfad10dd6",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/Ekq91FaIDQKi.jpg",
+              "sortOrder": 1,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "interior": [
+            {
+              "id": "01a2a499-ea89-7b0f-88af-923dc4d3c272",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/UxmKyQBlpiIS.jpg",
+              "sortOrder": 2,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-ea89-7c22-9ed0-1e8b63fb013e",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/KEFjrfhxiNDZ.jpg",
+              "sortOrder": 3,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-ea89-7c67-bc54-e9f739fbc67b",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/t3RB0uCGoKHp.jpg",
+              "sortOrder": 4,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-ea89-7cc1-8850-fd0aaac484fc",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/sBJMgdcry3nU.jpg",
+              "sortOrder": 5,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-ea89-7d0c-ab84-1bf38d2ab25c",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/UTK3kcuvPblp.jpg",
+              "sortOrder": 6,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-ea89-7d90-b832-69dbf9dfbf5b",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/5LwxoaquOpJD.jpg",
+              "sortOrder": 7,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-ea89-7dae-aab5-b1c0a9fabd19",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/26QcVNyJLra1.jpg",
+              "sortOrder": 8,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 30
+    },
+    {
+      "id": "01a25ede-768f-77ae-97e8-e5d44494cd5f",
+      "name": "본관침실10평1(원룸형,취사불가,랜덤배정)",
+      "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
+      "roomInfo": "",
+      "usageGuide": "",
+      "group": null,
+      "size": 33.06,
+      "baseOccupancy": 2,
+      "maxOccupancy": 2,
+      "totalRoomCount": {
+        "bedroom": 1,
+        "bathroom": 1,
+        "livingRoom": 0,
+        "ondol": 0,
+        "kitchen": 0
+      },
+      "bedTypes": [
+        "더블 베드"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "bedroom",
+          "bedCount": {
+            "double": 1,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 0
+          }
+        }
+      ],
+      "amenities": [
+        "헤어드라이어",
+        "에어컨",
+        "TV",
+        "무선인터넷",
+        "냉장고",
+        "전기포트",
+        "금연",
+        "화재 감지기",
+        "소화기",
+        "남녀공용",
+        "욕실용품"
+      ],
+      "roomViews": [ ],
+      "roomStructures": [
+        "원룸형"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "18:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "Y"
+      },
+      "images": [
+        {
+          "thumbnail": [
+            {
+              "id": "01a2a499-eba5-7ee6-8941-35785dc8e137",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/cXu6fgNSyP2r.jpg",
+              "sortOrder": 1,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "interior": [
+            {
+              "id": "01a2a499-eba5-7f33-a8bd-a645fd0bafd5",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/7ZV3JX2q4mBn.jpg",
+              "sortOrder": 2,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-eba5-7fc1-9606-ced03d8a6d6a",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/pH1JfsQXq9Vk.jpg",
+              "sortOrder": 3,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-eba6-7020-8af7-b3698bb2c5f6",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/qv5r4xEgSLID.jpg",
+              "sortOrder": 4,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-eba6-708f-ba15-473f73f7a4e1",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/HDvnumFbYC8p.jpg",
+              "sortOrder": 5,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-eba6-70f7-886a-5d259c580d76",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/iQB9seEMUVuK.jpg",
+              "sortOrder": 6,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-eba6-7140-b4b2-b7de92a38850",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/szR02Sy4vqMH.jpg",
+              "sortOrder": 7,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 31
+    },
+    {
+      "id": "01a25ede-7717-7e02-826a-d285b5896660",
+      "name": "본관침실10평2(원룸형,취사불가,랜덤배정)",
+      "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
+      "roomInfo": "",
+      "usageGuide": "",
+      "group": null,
+      "size": 33.06,
+      "baseOccupancy": 2,
+      "maxOccupancy": 2,
+      "totalRoomCount": {
+        "bedroom": 1,
+        "bathroom": 1,
+        "livingRoom": 0,
+        "ondol": 0,
+        "kitchen": 0
+      },
+      "bedTypes": [
+        "더블 베드"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "bedroom",
+          "bedCount": {
+            "double": 1,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 0
+          }
+        }
+      ],
+      "amenities": [
+        "헤어드라이어",
+        "에어컨",
+        "TV",
+        "무선인터넷",
+        "냉장고",
+        "전기포트",
+        "금연",
+        "화재 감지기",
+        "소화기",
+        "남녀공용",
+        "욕실용품"
+      ],
+      "roomViews": [ ],
+      "roomStructures": [
+        "원룸형"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "18:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "Y"
+      },
+      "images": [
+        {
+          "thumbnail": [
+            {
+              "id": "01a2a499-eacd-7663-b604-375d0292404f",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/VGZsDKYjhegU.jpg",
+              "sortOrder": 1,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "interior": [
+            {
+              "id": "01a2a499-eacd-76ea-b82d-1a0c6d14651d",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/w9ZE7m8yh1R5.jpg",
+              "sortOrder": 2,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-eacd-77ee-b78e-514d66b51530",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/Iu5zSGfTgo1h.jpg",
+              "sortOrder": 3,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-eacd-7853-bc62-fd3ae3bfefc7",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/IMKLESRlOBbj.jpg",
+              "sortOrder": 4,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-eacd-797b-8cb0-19c6154a02df",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/kBEwM4TC9QGi.jpg",
+              "sortOrder": 5,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-eacd-79c5-a931-14823d1c03e5",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/qU1faZ4mJXIh.jpg",
+              "sortOrder": 6,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 32
+    },
+    {
+      "id": "01a25ede-79bb-75fa-a729-9f1ed407f5e1",
+      "name": "본관침실10평3(원룸형,취사불가,랜덤배정)",
+      "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
+      "roomInfo": "",
+      "usageGuide": "",
+      "group": null,
+      "size": 33.06,
+      "baseOccupancy": 2,
+      "maxOccupancy": 2,
+      "totalRoomCount": {
+        "bedroom": 1,
+        "bathroom": 1,
+        "livingRoom": 0,
+        "ondol": 0,
+        "kitchen": 0
+      },
+      "bedTypes": [
+        "더블 베드"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "bedroom",
+          "bedCount": {
+            "double": 1,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 0
+          }
+        }
+      ],
+      "amenities": [
+        "헤어드라이어",
+        "에어컨",
+        "TV",
+        "무선인터넷",
+        "냉장고",
+        "전기포트",
+        "금연",
+        "화재 감지기",
+        "소화기",
+        "남녀공용",
+        "욕실용품"
+      ],
+      "roomViews": [ ],
+      "roomStructures": [
+        "원룸형"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "18:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "Y"
+      },
+      "images": [
+        {
+          "thumbnail": [
+            {
+              "id": "01a2a499-ebee-7e48-84f2-7469a7f76c1a",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/DSk8bCFc6EAN.jpg",
+              "sortOrder": 1,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "interior": [
+            {
+              "id": "01a2a499-ebee-7eb6-8fc2-11f52f0e975a",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/TlJA3qNexR0d.jpg",
+              "sortOrder": 2,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-ebee-7efe-a375-e336d7778dc0",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/cQefnaFAkSC3.jpg",
+              "sortOrder": 3,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-ebee-7f21-b91f-b9ac9af072bd",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/RJDCytKHvIQG.jpg",
+              "sortOrder": 4,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-ebee-7f97-9c87-fe4db7dc9b5f",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/A5HJWlTMtcXq.jpg",
+              "sortOrder": 5,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-ebee-7fbc-bc49-1dd5041e08da",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/6Xesb9nESMpC.jpg",
+              "sortOrder": 6,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 33
+    },
+    {
+      "id": "01a25ede-779e-739f-9d70-80a1d71da1e5",
+      "name": "본관침실10평4(원룸형,취사불가,랜덤배정)",
+      "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
+      "roomInfo": "",
+      "usageGuide": "",
+      "group": null,
+      "size": 33.06,
+      "baseOccupancy": 2,
+      "maxOccupancy": 2,
+      "totalRoomCount": {
+        "bedroom": 1,
+        "bathroom": 1,
+        "livingRoom": 0,
+        "ondol": 0,
+        "kitchen": 0
+      },
+      "bedTypes": [
+        "더블 베드"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "bedroom",
+          "bedCount": {
+            "double": 1,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 0
+          }
+        }
+      ],
+      "amenities": [
+        "헤어드라이어",
+        "에어컨",
+        "TV",
+        "무선인터넷",
+        "냉장고",
+        "전기포트",
+        "금연",
+        "화재 감지기",
+        "소화기",
+        "남녀공용",
+        "욕실용품"
+      ],
+      "roomViews": [ ],
+      "roomStructures": [
+        "원룸형"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "18:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "Y"
+      },
+      "images": [
+        {
+          "thumbnail": [
+            {
+              "id": "01a2a499-eb14-725b-8026-06a68783406c",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/LZ2XzuWjqvcN.jpg",
+              "sortOrder": 1,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "interior": [
+            {
+              "id": "01a2a499-eb14-730d-8876-bc0d3e67a01e",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/pdLrP5wH6R8t.jpg",
+              "sortOrder": 2,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-eb14-73b0-9aa3-33314cbe631a",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/1M0hmpZw4jEl.jpg",
+              "sortOrder": 3,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-eb14-7411-8b39-ec7a0067344f",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/eg2Wohnm0LDB.jpg",
+              "sortOrder": 4,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-eb14-7497-9c90-234d8c18027c",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/9PLkuEiSs1qd.jpg",
+              "sortOrder": 5,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-eb14-74db-9c38-154eb893443c",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/RAE4OKkQl91J.jpg",
+              "sortOrder": 6,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-eb14-7631-88b4-272f26633982",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/aiKGVW5nqyNM.jpg",
+              "sortOrder": 7,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 34
+    },
+    {
+      "id": "01a25ede-787d-7997-895e-9088d1f12bcb",
+      "name": "본관침실10평5(원룸형,취사불가,랜덤배정)",
+      "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
+      "roomInfo": "",
+      "usageGuide": "",
+      "group": null,
+      "size": 33.06,
+      "baseOccupancy": 2,
+      "maxOccupancy": 2,
+      "totalRoomCount": {
+        "bedroom": 1,
+        "bathroom": 1,
+        "livingRoom": 0,
+        "ondol": 0,
+        "kitchen": 0
+      },
+      "bedTypes": [
+        "더블 베드"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "bedroom",
+          "bedCount": {
+            "double": 1,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 0
+          }
+        }
+      ],
+      "amenities": [
+        "헤어드라이어",
+        "에어컨",
+        "TV",
+        "무선인터넷",
+        "냉장고",
+        "전기포트",
+        "금연",
+        "화재 감지기",
+        "소화기",
+        "남녀공용",
+        "욕실용품"
+      ],
+      "roomViews": [ ],
+      "roomStructures": [
+        "원룸형"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "18:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "Y"
+      },
+      "images": [
+        {
+          "thumbnail": [
+            {
+              "id": "01a2a499-ec4a-752c-97ea-491d876b3fd7",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/yLFecsKl4nGq.jpg",
+              "sortOrder": 1,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "interior": [
+            {
+              "id": "01a2a499-ec4a-7872-96ed-e518afb22d55",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/hH5iMlIY20Uq.jpg",
+              "sortOrder": 2,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-ec4a-78ed-a07e-1f509126337c",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/YbdL2u0xsKZX.jpg",
+              "sortOrder": 3,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-ec4a-7983-abb4-97898c582274",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/hxEqQH0AWPub.jpg",
+              "sortOrder": 4,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-ec4a-7a47-af2a-3951ceb62bf2",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/ph3SvKtNn7HV.jpg",
+              "sortOrder": 5,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-ec4a-7a8c-9601-9ebe5de939c7",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/1QjKGE4nJDpu.jpg",
+              "sortOrder": 6,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 35
+    },
+    {
+      "id": "01a25ede-7d3e-7a26-a7a1-56db536d7372",
+      "name": "본관침실10평6(원룸형,취사불가,랜덤배정)",
+      "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
+      "roomInfo": "",
+      "usageGuide": "",
+      "group": null,
+      "size": 33.06,
+      "baseOccupancy": 2,
+      "maxOccupancy": 2,
+      "totalRoomCount": {
+        "bedroom": 1,
+        "bathroom": 1,
+        "livingRoom": 0,
+        "ondol": 0,
+        "kitchen": 0
+      },
+      "bedTypes": [
+        "더블 베드"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "bedroom",
+          "bedCount": {
+            "double": 1,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 0
+          }
+        }
+      ],
+      "amenities": [
+        "헤어드라이어",
+        "에어컨",
+        "TV",
+        "무선인터넷",
+        "냉장고",
+        "전기포트",
+        "금연",
+        "화재 감지기",
+        "소화기",
+        "남녀공용",
+        "욕실용품"
+      ],
+      "roomViews": [ ],
+      "roomStructures": [
+        "원룸형"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "18:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "Y"
+      },
+      "images": [
+        {
+          "thumbnail": [
+            {
+              "id": "01a2a499-eb68-7ca4-92a9-a215c66c5b29",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/v5jN9FHnp4QI.jpg",
+              "sortOrder": 1,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "interior": [
+            {
+              "id": "01a2a499-eb68-7eaa-9bfc-4cb15c0b6db8",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/3KUN59iVsojz.jpg",
+              "sortOrder": 2,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-eb68-7eeb-940f-dabf0e3590ae",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/o4n9ePaF01id.jpg",
+              "sortOrder": 3,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-eb68-7f4a-9aeb-36eb71fe78c8",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/FCfpsgvIk0wG.jpg",
+              "sortOrder": 4,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-eb69-7104-8b8d-ec139a9296b5",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/YgPcDVMshWJp.jpg",
+              "sortOrder": 5,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-eb69-724d-ae67-8e3cd0ead53f",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/hiMwHZ3zrm6a.jpg",
+              "sortOrder": 6,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 36
+    },
+    {
+      "id": "01a25ede-792d-78b4-8e38-3cd5ed809e7d",
+      "name": "본관침실10평7(원룸형,취사불가,랜덤배정)",
+      "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
+      "roomInfo": "",
+      "usageGuide": "",
+      "group": null,
+      "size": 33.06,
+      "baseOccupancy": 2,
+      "maxOccupancy": 2,
+      "totalRoomCount": {
+        "bedroom": 1,
+        "bathroom": 1,
+        "livingRoom": 0,
+        "ondol": 0,
+        "kitchen": 0
+      },
+      "bedTypes": [
+        "더블 베드"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "bedroom",
+          "bedCount": {
+            "double": 1,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 0
+          }
+        }
+      ],
+      "amenities": [
+        "헤어드라이어",
+        "에어컨",
+        "TV",
+        "무선인터넷",
+        "냉장고",
+        "전기포트",
+        "금연",
+        "화재 감지기",
+        "소화기",
+        "남녀공용",
+        "욕실용품"
+      ],
+      "roomViews": [ ],
+      "roomStructures": [
+        "원룸형"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "18:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "Y"
+      },
+      "images": [
+        {
+          "thumbnail": [
+            {
+              "id": "01a2a499-ec9a-7022-b907-a2080871f944",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/NaOKHD8Z7s0V.jpg",
+              "sortOrder": 1,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "interior": [
+            {
+              "id": "01a2a499-ec9a-7125-bef3-7645cff49a03",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/1qBapcLkRDjA.jpg",
+              "sortOrder": 2,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-ec9a-7190-be54-782f58f2f161",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/3yEYzPQTqgs8.jpg",
+              "sortOrder": 3,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-ec9a-725f-9b23-b5459effe89c",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/9RBrJQeOFmwA.jpg",
+              "sortOrder": 4,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-ec9a-731d-9d49-815095030f88",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/WPjDFGTJ372e.jpg",
+              "sortOrder": 5,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-ec9a-7363-9030-ee7272925b71",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/tRMH0E8FzGKn.jpg",
+              "sortOrder": 6,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 37
+    },
+    {
+      "id": "01a25ede-7e68-7655-bce3-4f5d8f068601",
+      "name": "본관침실10평8(원룸형,취사불가,랜덤배정)",
+      "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
+      "roomInfo": "",
+      "usageGuide": "",
+      "group": null,
+      "size": 33.06,
+      "baseOccupancy": 2,
+      "maxOccupancy": 2,
+      "totalRoomCount": {
+        "bedroom": 1,
+        "bathroom": 1,
+        "livingRoom": 0,
+        "ondol": 0,
+        "kitchen": 0
+      },
+      "bedTypes": [
+        "더블 베드"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "bedroom",
+          "bedCount": {
+            "double": 1,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 0
+          }
+        }
+      ],
+      "amenities": [
+        "헤어드라이어",
+        "에어컨",
+        "TV",
+        "무선인터넷",
+        "냉장고",
+        "전기포트",
+        "금연",
+        "화재 감지기",
+        "소화기",
+        "남녀공용",
+        "욕실용품"
+      ],
+      "roomViews": [ ],
+      "roomStructures": [
+        "원룸형"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "18:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "Y"
+      },
+      "images": [
+        {
+          "thumbnail": [
+            {
+              "id": "01a2a499-ecdf-7758-ba9b-6847901d4b98",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/zL0aTXUlCxQ9.jpg",
+              "sortOrder": 1,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "interior": [
+            {
+              "id": "01a2a499-ecdf-7b3e-b976-5368f762d656",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/KtcxXpYyZdvT.jpg",
+              "sortOrder": 2,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-ecdf-7bd5-9038-efcc01695330",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/OuHfUlnpdCWc.jpg",
+              "sortOrder": 3,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-ecdf-7cb3-82a7-b24ccc8ccfe9",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/kCmVq4hKFeXb.jpg",
+              "sortOrder": 4,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-ecdf-7d2d-93d1-3b85ce461106",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/zAkicydDe0IL.jpg",
+              "sortOrder": 5,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-ecdf-7d61-ae2c-570b19d581a5",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/lrQvVUEpMLui.jpg",
+              "sortOrder": 6,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-ecdf-7f19-9e51-2169a4b9112b",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/3tiXPQFNajq4.jpg",
+              "sortOrder": 7,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 38
+    },
+    {
+      "id": "01a25ede-7df5-73bc-8b43-b923444debd8",
+      "name": "온돌18평1(오션뷰,분리형,랜덤배정)",
+      "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
+      "roomInfo": "",
+      "usageGuide": "",
+      "group": null,
+      "size": 59.5,
+      "baseOccupancy": 6,
+      "maxOccupancy": 8,
+      "totalRoomCount": {
+        "bedroom": 0,
+        "bathroom": 1,
+        "livingRoom": 1,
+        "ondol": 1,
+        "kitchen": 1
+      },
+      "bedTypes": [
+        "바닥침구"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "ondol",
+          "bedCount": {
+            "double": 0,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 5
+          }
+        }
+      ],
+      "amenities": [
+        "헤어드라이어",
+        "에어컨",
+        "TV",
+        "무선인터넷",
+        "취사시설/도구",
+        "전기밥솥",
+        "냉장고",
+        "전기포트",
+        "금연",
+        "화재 감지기",
+        "소화기",
+        "인덕션",
+        "남녀공용",
+        "욕실용품"
+      ],
+      "roomViews": [
+        "바다전망(씨뷰)"
+      ],
+      "roomStructures": [
+        "분리형"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "18:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "Y"
+      },
+      "images": [
+        {
+          "thumbnail": [
+            {
+              "id": "01a2a499-edb7-71ac-8dc2-d8e46bdce722",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/DawAVhr9GJs1.jpg",
+              "sortOrder": 1,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "interior": [
+            {
+              "id": "01a2a499-edb7-73f0-9e18-817e368b8164",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/u8N39xi1SAR4.jpg",
+              "sortOrder": 2,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-edb7-7467-9e04-e4afb7853d3e",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/3KCxojAwvYZb.jpg",
+              "sortOrder": 3,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-edb7-74a1-ac7a-1fecf93584b6",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/1kndb6p0jvlS.jpg",
+              "sortOrder": 4,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-edb7-7515-b419-a8ca6c55d4e8",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/LEPvIHDOSgYT.jpg",
+              "sortOrder": 5,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-edb7-7557-944e-3824265282b3",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/9N0yMKTtu7d1.jpg",
+              "sortOrder": 6,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-edb7-7576-8b5d-ae3c6186608e",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/cij3t2s1CNvB.jpg",
+              "sortOrder": 7,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-edb7-75cf-a247-15cc773a7052",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/FXuxazyg3ZfQ.jpg",
+              "sortOrder": 8,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 39
+    },
+    {
+      "id": "01a25ede-7a5d-7ef7-bb99-ca53809c84c0",
+      "name": "온돌18평2(오션뷰,분리형,랜덤배정)",
+      "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
+      "roomInfo": "",
+      "usageGuide": "",
+      "group": null,
+      "size": 59.5,
+      "baseOccupancy": 6,
+      "maxOccupancy": 8,
+      "totalRoomCount": {
+        "bedroom": 0,
+        "bathroom": 1,
+        "livingRoom": 1,
+        "ondol": 1,
+        "kitchen": 1
+      },
+      "bedTypes": [
+        "바닥침구"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "ondol",
+          "bedCount": {
+            "double": 0,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 5
+          }
+        }
+      ],
+      "amenities": [
+        "헤어드라이어",
+        "에어컨",
+        "TV",
+        "무선인터넷",
+        "취사시설/도구",
+        "전기밥솥",
+        "냉장고",
+        "전기포트",
+        "금연",
+        "화재 감지기",
+        "소화기",
+        "인덕션",
+        "남녀공용",
+        "욕실용품"
+      ],
+      "roomViews": [
+        "바다전망(씨뷰)"
+      ],
+      "roomStructures": [
+        "분리형"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "18:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "Y"
+      },
+      "images": [
+        {
+          "thumbnail": [
+            {
+              "id": "01a2a499-ed28-7e98-b1d2-70e7c389c576",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/1zPwvFsy36hM.jpg",
+              "sortOrder": 1,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "interior": [
+            {
+              "id": "01a2a499-ed28-7fb5-bf5c-c63efbd0980a",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/eGQBOypivAqn.jpg",
+              "sortOrder": 2,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-ed29-7012-975e-c5e711c9cd8a",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/hlB2sg4IXfr0.jpg",
+              "sortOrder": 3,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-ed29-7050-809f-592439dca9a3",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/NqfWeTgsS0jY.jpg",
+              "sortOrder": 4,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-ed29-71e5-ad14-527749ca82e3",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/eCRTf4BL70VE.jpg",
+              "sortOrder": 5,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-ed29-72e3-8b15-61c7778f6261",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/jGiDqO19AyB0.jpg",
+              "sortOrder": 6,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-ed29-7314-baf0-c22ebc0ea786",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/EUzsNxgb7fLY.jpg",
+              "sortOrder": 7,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-ed29-73e3-9b39-3bd80be0043a",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/LqWo3N6KuArl.jpg",
+              "sortOrder": 8,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 40
+    },
+    {
+      "id": "01a25ede-7f0c-71dd-a2b4-d75a62c5d91b",
+      "name": "온돌18평3(오션뷰,분리형,랜덤배정)",
+      "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
+      "roomInfo": "",
+      "usageGuide": "",
+      "group": null,
+      "size": 59.5,
+      "baseOccupancy": 6,
+      "maxOccupancy": 8,
+      "totalRoomCount": {
+        "bedroom": 0,
+        "bathroom": 1,
+        "livingRoom": 1,
+        "ondol": 1,
+        "kitchen": 1
+      },
+      "bedTypes": [
+        "바닥침구"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "ondol",
+          "bedCount": {
+            "double": 0,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 5
+          }
+        }
+      ],
+      "amenities": [
+        "헤어드라이어",
+        "에어컨",
+        "TV",
+        "무선인터넷",
+        "취사시설/도구",
+        "전기밥솥",
+        "냉장고",
+        "전기포트",
+        "금연",
+        "화재 감지기",
+        "소화기",
+        "인덕션",
+        "남녀공용",
+        "욕실용품"
+      ],
+      "roomViews": [
+        "바다전망(씨뷰)"
+      ],
+      "roomStructures": [
+        "분리형"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "18:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "Y"
+      },
+      "images": [
+        {
+          "thumbnail": [
+            {
+              "id": "01a2a499-ee0c-70fe-8793-c80fa3ea407e",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/Zoq3igfVEpmY.jpg",
+              "sortOrder": 1,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "interior": [
+            {
+              "id": "01a2a499-ee0c-737b-b849-c88636b9f30b",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/fSE43UsH1aFw.jpg",
+              "sortOrder": 2,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-ee0c-7414-8fd5-9c1d26fe6823",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/Ax1Y5Mn0hPwo.jpg",
+              "sortOrder": 3,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-ee0c-76cd-959e-47dfbc0c99e3",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/oJAQIODMNkaE.jpg",
+              "sortOrder": 4,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-ee0c-7848-a3fe-7e724202c73d",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/ZGXkIbfny9oD.jpg",
+              "sortOrder": 5,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-ee0c-791d-a907-94ce07de20df",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/tI2avDdhK1y9.jpg",
+              "sortOrder": 6,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-ee0c-79d1-ba36-207216811c75",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/t8XR1w9hoQFd.jpg",
+              "sortOrder": 7,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 41
+    },
+    {
+      "id": "01a25ede-7f8a-7c97-967a-ac4fa76dc775",
+      "name": "특실(분리형)",
+      "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
+      "roomInfo": "",
+      "usageGuide": "",
+      "group": null,
+      "size": 82.65,
+      "baseOccupancy": 8,
+      "maxOccupancy": 10,
+      "totalRoomCount": {
+        "bedroom": 1,
+        "bathroom": 1,
+        "livingRoom": 1,
+        "ondol": 1,
+        "kitchen": 1
+      },
+      "bedTypes": [
+        "더블 베드",
+        "바닥침구"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "bedroom",
+          "bedCount": {
+            "double": 1,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 0
+          }
+        },
+        {
+          "roomIndex": 2,
+          "roomKind": "ondol",
+          "bedCount": {
+            "double": 0,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 3
+          }
+        }
+      ],
+      "amenities": [
+        "헤어드라이어",
+        "에어컨",
+        "TV",
+        "무선인터넷",
+        "취사시설/도구",
+        "전기밥솥",
+        "냉장고",
+        "전기포트",
+        "테라스",
+        "금연",
+        "화재 감지기",
+        "소화기",
+        "인덕션",
+        "남녀공용",
+        "욕실용품"
+      ],
+      "roomViews": [ ],
+      "roomStructures": [
+        "분리형"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "18:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "Y"
+      },
+      "images": [
+        {
+          "thumbnail": [
+            {
+              "id": "01a2a499-ed7a-7343-8743-5fea05434149",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/8VmqO0XSWz7u.jpg",
+              "sortOrder": 1,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "interior": [
+            {
+              "id": "01a2a499-ed7a-73fe-a7f8-d48c794d07dc",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/MOxL1cI69ZTh.jpg",
+              "sortOrder": 2,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-ed7a-7534-ab92-36431cee5023",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/hAKaeJocLry7.jpg",
+              "sortOrder": 3,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-ed7a-7594-8d8d-c5c5d35af134",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/tMj6xV2HsZfc.jpg",
+              "sortOrder": 4,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-ed7a-767a-9e8d-35b7cc45cb43",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/PKvOX8z3eN0i.jpg",
+              "sortOrder": 5,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-ed7a-77a7-9c23-fdef9ae72ecc",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/Fsr4cS8X3lbN.jpg",
+              "sortOrder": 6,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-ed7a-7831-b343-4a0a02fb669f",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/WOBN3CeyEqio.jpg",
+              "sortOrder": 7,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-ed7a-784c-940f-f6117a552d25",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/x1SbIkqPnyQJ.jpg",
+              "sortOrder": 8,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2a499-ed7a-788e-861e-ae23a3944e46",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/Yoah4cN1tTkx.jpg",
+              "sortOrder": 9,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 42
+    }
+  ],
+  "homepage": {
+    "id": "01a2a5d6-bc6d-79a2-9765-9d4adb34b712",
+    "domain": "yangjips.co.kr",
+    "templateType": "full_banner_slider_group",
+    "images": [
+      {
+        "logo": [ ]
+      }
+    ],
+    "seo": {
+      "title": "",
+      "description": "",
+      "keywords": "",
+      "naverSiteVerification": "",
+      "googleSiteVerification": ""
+    },
+    "socialLinks": {
+      "facebook": null,
+      "instagram": null,
+      "blog": null,
+      "youtube": null
+    },
+    "customFields": {
+      "pages": {
+        "index": {
+          "sections": [
+            {
+              "hero": {
+                "title": "",
+                "images": [ ],
+                "videos": [ ],
+                "mediaType": "image",
+                "description": ""
+              },
+              "closing": {
+                "title": "",
+                "images": [ ],
+                "videos": [ ],
+                "mediaType": "image",
+                "description": ""
+              },
+              "essence": {
+                "title": "",
+                "images": [ ],
+                "videos": [ ],
+                "mediaType": "image",
+                "description": ""
+              },
+              "gallery": {
+                "title": "",
+                "images": [ ],
+                "videos": [ ],
+                "mediaType": "image",
+                "description": ""
+              },
+              "signature": {
+                "title": "",
+                "images": [ ],
+                "videos": [ ],
+                "mediaType": "image",
+                "description": ""
+              }
+            }
+          ]
+        },
+        "directions": {
+          "sections": [
+            {
+              "hero": {
+                "title": "",
+                "images": [ ]
+              },
+              "notice": {
+                "title": "",
+                "description": ""
+              }
+            }
+          ]
+        },
+        "main": {
+          "sections": [
+            {
+              "hero": {
+                "title": "",
+                "images": [ ],
+                "description": ""
+              },
+              "about": [ ]
+            }
+          ]
+        },
+        "room": [ ],
+        "facility": [ ],
+        "reservation": {
+          "sections": [
+            {
+              "hero": {
+                "title": "",
+                "images": [ ]
+              },
+              "about": {
+                "title": "",
+                "images": [ ],
+                "description": ""
+              }
+            }
+          ]
+        },
+        "nearbyAttractions": {
+          "sections": [
+            {
+              "hero": {
+                "title": "",
+                "images": [ ],
+                "description": ""
+              },
+              "about": [ ],
+              "enabled": false
+            }
+          ]
+        },
+        "layoutMap": {
+          "sections": [
+            {
+              "hero": {
+                "title": "",
+                "images": [ ],
+                "description": ""
+              },
+              "about": {
+                "title": "",
+                "images": [ ],
+                "description": ""
+              },
+              "enabled": false
+            }
+          ]
+        },
+        "landing": {
+          "sections": [
+            {
+              "hero": {
+                "images": [ ]
+              },
+              "about": [ ],
+              "enabled": false
+            }
+          ]
+        }
+      },
+      "popup": {
+        "popups": [ ]
+      },
+      "theme": {
+        "font": {
+          "koMain": null,
+          "koSub": null,
+          "enMain": null
+        },
+        "color": null
+      },
+      "property": {
+        "name": "제부도 양지 오션뷰 펜션",
+        "images": [ ],
+        "nameEn": "Jebudo Yangji Ocean View Pension"
+      },
+      "roomtypes": [
+        {
+          "id": "01a25e71-08cd-7f29-9c81-2d774cb6aca0",
+          "images": [ ]
+        },
+        {
+          "id": "01a25ec3-1dda-7652-9b8f-a3e271b9d3d9",
+          "images": [ ]
+        },
+        {
+          "id": "01a25ec3-2266-71af-aa3d-c941e958cf13",
+          "images": [ ]
+        },
+        {
+          "id": "01a25ec3-196f-7279-8b40-8dfacda10747",
+          "images": [ ]
+        },
+        {
+          "id": "01a25ec3-19c9-70b1-bba7-3ab8b7e5a664",
+          "images": [ ]
+        },
+        {
+          "id": "01a25ec3-1a22-7c43-a4ba-e28a7798c84f",
+          "images": [ ]
+        },
+        {
+          "id": "01a25ec3-2369-71bc-84ba-8f315a98f6e6",
+          "images": [ ]
+        },
+        {
+          "id": "01a25ec3-1f2c-76ed-ac59-e4a063c74d42",
+          "images": [ ]
+        },
+        {
+          "id": "01a25ec3-1a74-7f1f-bdc1-ab1cf48cd441",
+          "images": [ ]
+        },
+        {
+          "id": "01a25ec3-1ac1-7650-9352-04a2e2241a27",
+          "images": [ ]
+        },
+        {
+          "id": "01a25ec3-23c6-7ed0-973f-f95868d6c241",
+          "images": [ ]
+        },
+        {
+          "id": "01a25ec3-1ff1-70a0-ada8-f90e6f32cd80",
+          "images": [ ]
+        },
+        {
+          "id": "01a25ec3-1b0a-7488-b77d-c3ea0aa0014e",
+          "images": [ ]
+        },
+        {
+          "id": "01a25ec3-1ebe-7264-ba45-bc45d6e8ca77",
+          "images": [ ]
+        },
+        {
+          "id": "01a25ec3-20a6-79b6-9948-1f9c8a57a052",
+          "images": [ ]
+        },
+        {
+          "id": "01a25ec3-1b7a-7f47-a19a-e61c07e25a0e",
+          "images": [ ]
+        },
+        {
+          "id": "01a25ec3-1bfb-7da1-b581-4b920728607d",
+          "images": [ ]
+        },
+        {
+          "id": "01a25ec3-1e3b-787d-9cce-2d6109f4663d",
+          "images": [ ]
+        },
+        {
+          "id": "01a25ec3-2101-7517-8ff0-cc03c233e79c",
+          "images": [ ]
+        },
+        {
+          "id": "01a25ec3-1f93-7039-a669-c7428f1a4298",
+          "images": [ ]
+        },
+        {
+          "id": "01a25ec3-2048-7e19-801d-e4f7aca0caa9",
+          "images": [ ]
+        },
+        {
+          "id": "01a25ec3-1c58-7cbf-bee3-81e556d6c4be",
+          "images": [ ]
+        },
+        {
+          "id": "01a25ec3-1d5e-760a-98c1-c43f76ea9292",
+          "images": [ ]
+        },
+        {
+          "id": "01a25ec3-1cab-7145-954f-0efacd500e8b",
+          "images": [ ]
+        },
+        {
+          "id": "01a25ec3-1cfa-7ba1-a34d-b62dd571b076",
+          "images": [ ]
+        },
+        {
+          "id": "01a25ec3-2316-718b-9a44-543e5082e21e",
+          "images": [ ]
+        },
+        {
+          "id": "01a25ec3-220d-75bf-82ef-0e32ca947472",
+          "images": [ ]
+        },
+        {
+          "id": "01a25ec3-245d-7f89-9550-917990dbb000",
+          "images": [ ]
+        },
+        {
+          "id": "01a25ec3-21b5-72f1-bf25-b8cbeaf48228",
+          "images": [ ]
+        },
+        {
+          "id": "01a25ec3-22c1-7e32-9e75-dbacb14bdc7c",
+          "images": [ ]
+        },
+        {
+          "id": "01a25ede-768f-77ae-97e8-e5d44494cd5f",
+          "images": [ ]
+        },
+        {
+          "id": "01a25ede-7717-7e02-826a-d285b5896660",
+          "images": [ ]
+        },
+        {
+          "id": "01a25ede-79bb-75fa-a729-9f1ed407f5e1",
+          "images": [ ]
+        },
+        {
+          "id": "01a25ede-779e-739f-9d70-80a1d71da1e5",
+          "images": [ ]
+        },
+        {
+          "id": "01a25ede-787d-7997-895e-9088d1f12bcb",
+          "images": [ ]
+        },
+        {
+          "id": "01a25ede-7d3e-7a26-a7a1-56db536d7372",
+          "images": [ ]
+        },
+        {
+          "id": "01a25ede-792d-78b4-8e38-3cd5ed809e7d",
+          "images": [ ]
+        },
+        {
+          "id": "01a25ede-7e68-7655-bce3-4f5d8f068601",
+          "images": [ ]
+        },
+        {
+          "id": "01a25ede-7df5-73bc-8b43-b923444debd8",
+          "images": [ ]
+        },
+        {
+          "id": "01a25ede-7a5d-7ef7-bb99-ca53809c84c0",
+          "images": [ ]
+        },
+        {
+          "id": "01a25ede-7f0c-71dd-a2b4-d75a62c5d91b",
+          "images": [ ]
+        },
+        {
+          "id": "01a25ede-7f8a-7c97-967a-ac4fa76dc775",
+          "images": [ ]
+        }
+      ],
+      "footer": {
+        "ruralStayMark": null,
+        "ruralStayMarks": [ ]
+      }
+    }
+  }
+}
