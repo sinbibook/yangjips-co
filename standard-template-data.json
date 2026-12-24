@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.26.0",
-    "generatedAt": "2026-12-24T05:03:58.110820966Z",
+    "version": "1.27.0",
+    "generatedAt": "2026-12-24T05:09:04.297029891Z",
     "templateType": "full_banner_slider_group",
     "propertyId": "01a2502a-45fc-70d1-8d72-28088fb11bef",
     "homepageId": "01a2a5d6-bc6d-79a2-9765-9d4adb34b712"
@@ -6327,8 +6327,8 @@
                 "title": "Special Offers",
                 "images": [
                   {
-                    "id": "01a2a61e-4835-75ea-bea8-531c1c243da8",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2a5d6-bc6d-79a2-9765-9d4adb34b712/index_gallery/1798083331786-dh0w3i2qcl.jpg",
+                    "id": "01a2a673-dc5f-7c57-bbc2-1778bdd8aa2b",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2a5d6-bc6d-79a2-9765-9d4adb34b712/index_gallery/1798088940039-waz20sbmyy.jpg",
                     "sortOrder": 0,
                     "description": "",
                     "isSelected": true,
