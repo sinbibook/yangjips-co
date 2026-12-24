@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.43.0",
-    "generatedAt": "2026-12-24T09:02:37.606761802Z",
+    "version": "1.44.0",
+    "generatedAt": "2026-12-24T09:23:38.302072237Z",
     "templateType": "full_banner_slider_group",
     "propertyId": "01a2502a-45fc-70d1-8d72-28088fb11bef",
     "homepageId": "01a2a5d6-bc6d-79a2-9765-9d4adb34b712"
@@ -4409,7 +4409,7 @@
       "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
       "roomInfo": "",
       "usageGuide": "",
-      "group": "침실10평",
+      "group": "침실10평(오션뷰)",
       "size": 33.06,
       "baseOccupancy": 2,
       "maxOccupancy": 3,
