@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.30.0",
-    "generatedAt": "2026-12-24T05:21:56.808372340Z",
+    "version": "1.31.0",
+    "generatedAt": "2026-12-24T05:31:15.669123963Z",
     "templateType": "full_banner_slider_group",
     "propertyId": "01a2502a-45fc-70d1-8d72-28088fb11bef",
     "homepageId": "01a2a5d6-bc6d-79a2-9765-9d4adb34b712"
@@ -6347,7 +6347,7 @@
                     "id": "01a2a673-dc5f-7c57-bbc2-1778bdd8aa2b",
                     "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2a5d6-bc6d-79a2-9765-9d4adb34b712/index_gallery/1798088940039-waz20sbmyy.jpg",
                     "sortOrder": 0,
-                    "description": "",
+                    "description": "창 너머로 펼쳐지는 풍경",
                     "isSelected": true,
                     "blockId": null
                   },
@@ -6355,7 +6355,7 @@
                     "id": "01a2a61e-48c0-78ec-b3b7-19e8743e88c2",
                     "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2a5d6-bc6d-79a2-9765-9d4adb34b712/index_gallery/1798083331788-1v8h1gsa37.jpg",
                     "sortOrder": 1,
-                    "description": "",
+                    "description": "여유로운 공간 속 한끼",
                     "isSelected": true,
                     "blockId": null
                   },
@@ -6363,7 +6363,7 @@
                     "id": "01a2a61e-4846-7d83-906e-0a0b000885a9",
                     "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2a5d6-bc6d-79a2-9765-9d4adb34b712/index_gallery/1798083331780-qvpng506uz.jpg",
                     "sortOrder": 2,
-                    "description": "",
+                    "description": "자연 속 힐링의 시간",
                     "isSelected": true,
                     "blockId": null
                   },
