@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.29.0",
-    "generatedAt": "2026-12-24T05:19:21.890297632Z",
+    "version": "1.30.0",
+    "generatedAt": "2026-12-24T05:21:56.808372340Z",
     "templateType": "full_banner_slider_group",
     "propertyId": "01a2502a-45fc-70d1-8d72-28088fb11bef",
     "homepageId": "01a2a5d6-bc6d-79a2-9765-9d4adb34b712"
@@ -1660,7 +1660,7 @@
       "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
       "roomInfo": "",
       "usageGuide": "",
-      "group": null,
+      "group": "온돌10평",
       "size": 33.06,
       "baseOccupancy": 3,
       "maxOccupancy": 4,
@@ -6320,16 +6320,16 @@
                 "title": "햇살에 반짝이는 바다부터 노을빛으로 물드는 저녁까지, 시간에 따라 달라지는제부도 양지 오션뷰 펜션의 풍경을 바라보며 소중한 사람과 여유로운 하루를 보내세요.",
                 "images": [
                   {
-                    "id": "01a2a67c-9281-7b07-9f4c-4c4a979cecb5",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2a5d6-bc6d-79a2-9765-9d4adb34b712/index_essence/1798089511144-knhht7oxe1.jpg",
+                    "id": "01a2a67f-a2e7-789e-af21-ec91e88ee060",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2a5d6-bc6d-79a2-9765-9d4adb34b712/index_essence/1798089711954-iyarx41icv.JPG",
                     "sortOrder": 0,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
                   },
                   {
-                    "id": "01a2a67c-9256-7eb1-847f-c85646b1510e",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2a5d6-bc6d-79a2-9765-9d4adb34b712/index_essence/1798089511127-delxaj57tv.jpg",
+                    "id": "01a2a67f-a2b7-7d72-a820-fb3b2e7f2a02",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2a5d6-bc6d-79a2-9765-9d4adb34b712/index_essence/1798089711951-5z2337s9vv.JPG",
                     "sortOrder": 1,
                     "description": "",
                     "isSelected": true,
