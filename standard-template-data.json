@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.46.0",
-    "generatedAt": "2026-12-24T09:25:12.123686685Z",
+    "version": "1.47.0",
+    "generatedAt": "2026-12-24T12:43:00.508315131Z",
     "templateType": "full_banner_slider_group",
     "propertyId": "01a2502a-45fc-70d1-8d72-28088fb11bef",
     "homepageId": "01a2a5d6-bc6d-79a2-9765-9d4adb34b712"
@@ -22,12 +22,12 @@
     "checkin": "15:00",
     "checkout": "11:00",
     "checkInOutInfo": "[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 18시 00분\n※ 18시 이후 입실 예정 시 펜션으로 사전 문의 바랍니다.",
-    "usageGuide": "[공지사항]\n- 숙소의 이벤트, 부대시설은 숙소 상황에 따라 변동될 수 있습니다.\n- 반려동물 동반 불가합니다.\n- 미성년자는 보호자 동반 없이 입실이 불가합니다.\n\n[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 18시 00분\n※ 18시 이후 입실 예정 시 펜션으로 사전 문의 바랍니다.\n\n[인원추가정보]\n[연령기준]\n- 성인: 8세 이상\n- 아동: 24개월 이상~8세 미만\n- 유아: 24개월 미만\n\n[추가요금]\n- 결제방법: 후결제(현장결제)\n※ 영유아 기준 인원 포함 / 최대 인원 초과 불가\n\n[공용바베큐]\n- 이용 객실: 전 객실\n- 이용 장소: 바베큐장\n- 바배큐 형태: 숯+그릴\n- 제공 구성: 숯+그릴\n- 요금: 2~4인 30,000원 / 6~8인 50,000원 (1박 기준/현장 결제)\n- 준비 소요시간: 5~10분\n- 이용 시간: 15:00~20:00\n- 우천 시: 이용 가능\n- 동계 시: 이용 가능\n- 강풍 시: 이용 가능\n※ 9인 이상 단체 이용 시 펜션 별도 문의 필수\n\n[부대시설]\n[세미나실]\n- 구비 시설: 화이트보드 및 빔프로젝터 등 설치\n- 수용 인원: 약 80명\n- 요금: 1시간 100,000원\n- 이용 방법: 예약 필수 (미예약 시 이용 불가)\n- 결제 방식: 현장 결제\n\n[편의 및 주변 시설]\n- 와이파이 보유\n- 소화기 보유\n- 연기 감지기 보유\n- 일산화탄소 감지기 보유\n- 엘리베이터 미보유\n- 넷플릭스, OTT 이용 가능\n※ 개인 계정 필요\n\n[주변여행지]\n- 제부도 해수욕장 도보 6분\n- 제비꼬리길 도보 8분\n- 전곡항 빨강등대 차량 20분\n\n[주차장]\n- 주차장 보유\n- 이용 요금: 무료\n- 주차 대수: 최대 60대\n- 전기차 충전기 이용 불가\n※ 현장 상황에 따라 이용 불가할 수 있습니다.\n\n[교통편]\n- 자가용: 서울-과천-군포시내-47번 국도-39번 국도-서신-송교리행-제부도\n- 대중교통: 수원역 1004번 버스, 금정역 330번 버스, 사당역 1002번 버스, 제부도 입구 하차 후 마을버스 탑승 해안산책로 정류장 하차",
+    "usageGuide": "- 숙소의 이벤트, 부대시설은 숙소 상황에 따라 변동될 수 있습니다.\n- 반려동물 동반 불가합니다.\n- 미성년자는 보호자 동반 없이 입실이 불가합니다.\n\n[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 18시 00분\n※ 18시 이후 입실 예정 시 펜션으로 사전 문의 바랍니다.\n\n[인원추가정보]\n[연령기준]\n- 성인: 8세 이상\n- 아동: 24개월 이상~8세 미만\n- 유아: 24개월 미만\n\n[추가 요금]\n- 전객실\n- 요금: 성인 1인 20,000원, 아동 1인 20,000원, 유아 무료\n(1박기준/현장결제)\n※ 영유아 기준 인원 포함 / 최대 인원 초과 불가\n\n[공용바베큐]\n- 이용 객실: 전 객실\n- 이용 장소: 바베큐장\n- 바배큐 형태: 숯+그릴\n- 제공 구성: 숯+그릴\n- 요금: 2~4인 30,000원 / 6~8인 50,000원 (1박 기준/현장 결제)\n- 준비 소요시간: 5~10분\n- 이용 시간: 15:00~20:00\n- 우천 시: 이용 가능\n- 동계 시: 이용 가능\n- 강풍 시: 이용 가능\n※ 9인 이상 단체 이용 시 펜션 별도 문의 필수\n\n[부대시설]\n[세미나실]\n- 구비 시설: 화이트보드 및 빔프로젝터 등 설치\n- 수용 인원: 약 80명\n- 요금: 1시간 100,000원\n- 이용 방법: 예약 필수 (미예약 시 이용 불가)\n- 결제 방식: 현장 결제\n\n[편의 및 주변 시설]\n- 와이파이 보유\n- 소화기 보유\n- 연기 감지기 보유\n- 일산화탄소 감지기 보유\n- 엘리베이터 미보유\n- 넷플릭스, OTT 이용 가능\n※ 개인 계정 필요\n\n[주변여행지]\n- 제부도 해수욕장 도보 6분\n- 제비꼬리길 도보 8분\n- 전곡항 빨강등대 차량 20분\n\n[주차장]\n- 주차장 보유\n- 이용 요금: 무료\n- 주차 대수: 최대 60대\n- 전기차 충전기 이용 불가\n※ 현장 상황에 따라 이용 불가할 수 있습니다.\n\n[교통편]\n- 자가용: 서울-과천-군포시내-47번 국도-39번 국도-서신-송교리행-제부도\n- 대중교통: 수원역 1004번 버스, 금정역 330번 버스, 사당역 1002번 버스, 제부도 입구 하차 후 마을버스 탑승 해안산책로 정류장 하차",
     "reservationGuide": "- 숙소의 이벤트, 부대시설은 숙소 상황에 따라 변동될 수 있습니다.\n- 반려동물 동반 불가합니다.\n- 미성년자는 보호자 동반 없이 입실이 불가합니다.",
     "province": "도/시",
     "city": "시/군/구",
     "domain": "yangjips.co.kr",
-    "realtimeBookingId": "",
+    "realtimeBookingId": "https://www.bookingplay.co.kr/booking/1/14150",
     "ybsId": "",
     "tripPropertyId": "14150",
     "partnerType": "distributor_b",
@@ -322,6 +322,80 @@
             "blockId": null
           }
         ]
+      },
+      {
+        "id": "01a25e38-6190-7e2f-8b47-ca3c48c8e2bd",
+        "name": "부대시설",
+        "description": "",
+        "usageGuide": "[세미나실]\n- 구비 시설: 화이트보드 및 빔프로젝터 등 설치\n- 수용 인원: 약 80명\n- 요금: 1시간 100,000원\n- 이용 방법: 예약 필수 (미예약 시 이용 불가)\n- 결제 방식: 현장 결제",
+        "displayOrder": 5,
+        "images": [
+          {
+            "id": "01a2a80e-2abf-75e5-b2f4-356df581f490",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a25e38-6190-7e2f-8b47-ca3c48c8e2bd/main/1798115829414-uynkotqel3.jpg",
+            "sortOrder": 0,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2a80e-2ac7-7904-b8cb-1f7360c341a5",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a25e38-6190-7e2f-8b47-ca3c48c8e2bd/main/1798115829415-fd6of6d41c.jpg",
+            "sortOrder": 1,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2a80e-2b03-792e-bec8-db6f13658b1f",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a25e38-6190-7e2f-8b47-ca3c48c8e2bd/main/1798115829415-c5m6les8e4.jpg",
+            "sortOrder": 2,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          }
+        ]
+      },
+      {
+        "id": "01a25e1c-c2c5-738f-9bd1-1853c192307b",
+        "name": "편의 및 주변 시설",
+        "description": "",
+        "usageGuide": "- 와이파이 보유\n- 소화기 보유\n- 연기 감지기 보유\n- 일산화탄소 감지기 보유\n- 엘리베이터 미보유\n- 넷플릭스, OTT 이용 가능\n※ 개인 계정 필요\n\n[주변여행지]\n- 제부도 해수욕장 도보 6분\n- 제비꼬리길 도보 8분\n- 전곡항 빨강등대 차량 20분",
+        "displayOrder": 6,
+        "images": [
+          {
+            "id": "01a2a813-6a91-7cef-a0a9-327a92ba84d5",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a25e1c-c2c5-738f-9bd1-1853c192307b/main/1798116173789-bopyta7hhx.jpg",
+            "sortOrder": 0,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2a808-11aa-7d1d-9b82-f4e435fc01f4",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a25e1c-c2c5-738f-9bd1-1853c192307b/main/1798115430438-lkhobq6gts.jpg",
+            "sortOrder": 1,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2a808-117f-7c42-bc07-13553873acb7",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a25e1c-c2c5-738f-9bd1-1853c192307b/main/1798115430425-wyu98effh0.jpg",
+            "sortOrder": 2,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2a808-1212-7bc0-aee3-46cb52956cc0",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a25e1c-c2c5-738f-9bd1-1853c192307b/main/1798115430427-3xxg3phuzp.jpg",
+            "sortOrder": 3,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          }
+        ]
       }
     ],
     "refundPolicies": [
@@ -383,7 +457,7 @@
           {
             "id": "01a29cdf-e22b-7db0-8feb-a8e4da101527",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/22/OLUrBcHt07nq.jpg",
-            "sortOrder": 1,
+            "sortOrder": 0,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -393,7 +467,7 @@
           {
             "id": "01a29cdf-e22c-74bc-a861-c7fbd76963bf",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/22/j0w8Tsf6WVGZ.jpg",
-            "sortOrder": 2,
+            "sortOrder": 0,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -401,7 +475,7 @@
           {
             "id": "01a29cdf-e22c-7743-97d6-cbe04fd08dce",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/22/R2PqF0uYwxEr.jpg",
-            "sortOrder": 3,
+            "sortOrder": 1,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -409,7 +483,7 @@
           {
             "id": "01a29cdf-e22c-78f1-9aa8-5c5248aeee4d",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/22/U4ciLQA6oOgY.jpg",
-            "sortOrder": 4,
+            "sortOrder": 2,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -417,7 +491,7 @@
           {
             "id": "01a29cdf-e22c-7a65-8ca8-1b66690dbe79",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/22/YCPKiLyw76v0.jpg",
-            "sortOrder": 5,
+            "sortOrder": 3,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -425,7 +499,7 @@
           {
             "id": "01a29cdf-e22c-7b93-9ab1-a48db88471e5",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/22/SuBwkxNhYUpE.jpg",
-            "sortOrder": 6,
+            "sortOrder": 4,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -433,7 +507,7 @@
           {
             "id": "01a29cdf-e22c-7c85-b76b-6d81714d57a7",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/22/DTA8Y3u4Qc27.jpg",
-            "sortOrder": 7,
+            "sortOrder": 5,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -441,7 +515,7 @@
           {
             "id": "01a29cdf-e22c-7d5b-a8fe-719f5be85def",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/22/OxvrRpSMbowN.jpg",
-            "sortOrder": 8,
+            "sortOrder": 6,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -449,7 +523,7 @@
           {
             "id": "01a29cdf-e22c-7e39-94c7-75faa93bbe13",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/22/Fg5YBCmqnpeW.jpg",
-            "sortOrder": 9,
+            "sortOrder": 7,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -457,7 +531,7 @@
           {
             "id": "01a29cdf-e22c-7efe-9774-69ca09708379",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/22/hWPew2d7cF4D.jpg",
-            "sortOrder": 10,
+            "sortOrder": 8,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -465,7 +539,7 @@
           {
             "id": "01a29cdf-e22c-7fbf-9f27-8d6c12a61504",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/22/V7toxEmOYXMy.jpg",
-            "sortOrder": 11,
+            "sortOrder": 9,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -473,7 +547,7 @@
           {
             "id": "01a29cdf-e22d-71fe-b297-2c58aa4a4e33",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/22/UcN70d21YOGh.jpg",
-            "sortOrder": 12,
+            "sortOrder": 10,
             "description": "",
             "isSelected": true,
             "blockId": null
