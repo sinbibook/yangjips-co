@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.42.0",
-    "generatedAt": "2026-12-24T06:05:14.727091360Z",
+    "version": "1.43.0",
+    "generatedAt": "2026-12-24T09:02:37.606761802Z",
     "templateType": "full_banner_slider_group",
     "propertyId": "01a2502a-45fc-70d1-8d72-28088fb11bef",
     "homepageId": "01a2a5d6-bc6d-79a2-9765-9d4adb34b712"
@@ -491,7 +491,7 @@
       "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
       "roomInfo": "",
       "usageGuide": "",
-      "group": "온돌10평",
+      "group": "온돌10평(오션뷰)",
       "size": 33.06,
       "baseOccupancy": 3,
       "maxOccupancy": 4,
@@ -559,7 +559,7 @@
         {
           "thumbnail": [
             {
-              "id": "01a2a0a2-464e-74c6-bb58-ba28744abae7",
+              "id": "01a2a6bf-4133-7fb3-b739-db99e30aee8e",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/22/f6sGRxMqngdF.jpg",
               "sortOrder": 1,
               "description": "",
@@ -569,7 +569,7 @@
           ],
           "interior": [
             {
-              "id": "01a2a0a2-464e-7500-abc1-3bc58b6c0901",
+              "id": "01a2a6bf-4133-7fc6-9988-025812849fe5",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/22/ovNt3sX10iOG.jpg",
               "sortOrder": 2,
               "description": "",
@@ -577,7 +577,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a0a2-464e-7538-8ac8-e0508ee6fa8b",
+              "id": "01a2a6bf-4133-7ffe-bdb1-60a4f9588db9",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/22/A49HOohuyPgU.jpg",
               "sortOrder": 3,
               "description": "",
@@ -585,7 +585,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a0a2-464e-7592-9abe-fc962bbd7a0a",
+              "id": "01a2a6bf-4134-700b-b778-cbb450dfc016",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/22/NQYIcPpy6Ots.jpg",
               "sortOrder": 4,
               "description": "",
@@ -593,7 +593,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a0a2-464e-75c9-a663-d6dca537c398",
+              "id": "01a2a6bf-4134-7023-8cfa-7b645df5d7c8",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/22/NyXldpAa16H8.jpg",
               "sortOrder": 5,
               "description": "",
@@ -601,7 +601,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a0a2-464e-7623-893d-f4a08dd1638f",
+              "id": "01a2a6bf-4134-704b-9f2b-b5db1b58fcac",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/22/h3eVyZREQn1w.jpg",
               "sortOrder": 6,
               "description": "",
@@ -609,7 +609,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a0a2-464e-7659-b647-c2492ff8bb49",
+              "id": "01a2a6bf-4134-7065-80cb-f39c94799ce8",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/22/6Iuh3ztwHb27.jpg",
               "sortOrder": 7,
               "description": "",
@@ -628,7 +628,7 @@
       "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
       "roomInfo": "",
       "usageGuide": "",
-      "group": "온돌10평",
+      "group": "온돌10평(오션뷰)",
       "size": 33.06,
       "baseOccupancy": 3,
       "maxOccupancy": 4,
@@ -757,7 +757,7 @@
       "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
       "roomInfo": "",
       "usageGuide": "",
-      "group": "온돌10평",
+      "group": "온돌10평(오션뷰)",
       "size": 33.06,
       "baseOccupancy": 3,
       "maxOccupancy": 4,
@@ -825,7 +825,7 @@
         {
           "thumbnail": [
             {
-              "id": "01a2a61a-692f-722c-8f90-ae25c4b5535f",
+              "id": "01a2a6bf-41af-7079-b59a-9232ab0eb3f0",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/5cP38m67w9U4.jpg",
               "sortOrder": 1,
               "description": "",
@@ -835,7 +835,7 @@
           ],
           "interior": [
             {
-              "id": "01a2a61a-692f-72a1-8056-7766e6cfb4b6",
+              "id": "01a2a6bf-41af-7125-b81c-f1b02ef586ac",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/p723ogGxzvRQ.jpg",
               "sortOrder": 2,
               "description": "",
@@ -843,7 +843,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-692f-733d-9750-234bfa2426c4",
+              "id": "01a2a6bf-41af-71d1-a5aa-d0026847166a",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/qut3QkX4ZrRs.jpg",
               "sortOrder": 3,
               "description": "",
@@ -851,7 +851,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-692f-738f-80f3-d7b1dd9d0762",
+              "id": "01a2a6bf-41af-71ec-a0b8-c7f36a91d50c",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/gORatywZLs52.jpg",
               "sortOrder": 4,
               "description": "",
@@ -859,7 +859,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-692f-73c3-8ca1-65bae5ebaa3a",
+              "id": "01a2a6bf-41af-7220-aaa3-6761b20194f1",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/r24sbM1S9D5K.jpg",
               "sortOrder": 5,
               "description": "",
@@ -867,7 +867,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-692f-73dc-9841-7fcdb4979670",
+              "id": "01a2a6bf-41af-7254-9d2c-9df3a7c2e025",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/yjs3MOEY7zDI.jpg",
               "sortOrder": 6,
               "description": "",
@@ -886,7 +886,7 @@
       "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
       "roomInfo": "",
       "usageGuide": "",
-      "group": "온돌10평",
+      "group": "온돌10평(오션뷰)",
       "size": 33.06,
       "baseOccupancy": 3,
       "maxOccupancy": 4,
@@ -954,7 +954,7 @@
         {
           "thumbnail": [
             {
-              "id": "01a2a61a-73fa-7f7b-b91d-e3020e46f340",
+              "id": "01a2a711-c641-769e-9189-8cd66a55bba1",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/Dxptaeq3hvZP.jpg",
               "sortOrder": 1,
               "description": "",
@@ -964,7 +964,7 @@
           ],
           "interior": [
             {
-              "id": "01a2a61a-73fa-7f92-8b81-e9beeb4a8aa1",
+              "id": "01a2a711-c641-76c4-825f-8e8a092921d0",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/Py09w63SXhc8.jpg",
               "sortOrder": 2,
               "description": "",
@@ -972,7 +972,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-73fa-7fb9-9adc-f5717a3bcfe7",
+              "id": "01a2a711-c641-76e1-869c-5d9c571d6a9c",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/vhoSnV0MkAUx.jpg",
               "sortOrder": 3,
               "description": "",
@@ -980,7 +980,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-73fa-7fd5-9804-2a69522e2d0a",
+              "id": "01a2a711-c641-76fd-8b01-f717fb957441",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/EYeniROrogAb.jpg",
               "sortOrder": 4,
               "description": "",
@@ -988,7 +988,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-73fa-7fed-a940-8b809af34d23",
+              "id": "01a2a711-c641-7709-9e3d-4cf42604d8d4",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/bnfo4C6vPZE8.jpg",
               "sortOrder": 5,
               "description": "",
@@ -996,7 +996,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-73fb-701b-8929-6030637d94e5",
+              "id": "01a2a711-c641-7729-81a9-8343090df0e0",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/Hzn9M7Qh2wTx.jpg",
               "sortOrder": 6,
               "description": "",
@@ -1015,7 +1015,7 @@
       "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
       "roomInfo": "",
       "usageGuide": "",
-      "group": "온돌10평",
+      "group": "온돌10평(오션뷰)",
       "size": 33.06,
       "baseOccupancy": 3,
       "maxOccupancy": 4,
@@ -1083,7 +1083,7 @@
         {
           "thumbnail": [
             {
-              "id": "01a2a61a-69c7-7d4a-92a4-5ede29fa9cfa",
+              "id": "01a2a6bf-427b-7de0-b615-af115ad5fee2",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/uNJZxVeDBhiU.jpg",
               "sortOrder": 1,
               "description": "",
@@ -1093,7 +1093,7 @@
           ],
           "interior": [
             {
-              "id": "01a2a61a-69c7-7da3-a8fb-2b82c9c24bf5",
+              "id": "01a2a6bf-427b-7f55-9458-8e88189cf80d",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/GkWqfAJVDNy1.jpg",
               "sortOrder": 2,
               "description": "",
@@ -1101,7 +1101,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-69c7-7dd7-ac19-95d17658f3b2",
+              "id": "01a2a6bf-427b-7f62-8989-bd26891ac0ee",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/AsN0aK7bh9EM.jpg",
               "sortOrder": 3,
               "description": "",
@@ -1109,7 +1109,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-69c7-7e15-baeb-4c6e578b502f",
+              "id": "01a2a6bf-427c-700d-962a-dd6287f8c7a6",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/vn86CNf0y9oI.jpg",
               "sortOrder": 4,
               "description": "",
@@ -1117,7 +1117,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-69c7-7e3a-b5a7-a0336d648cec",
+              "id": "01a2a6bf-427c-7090-b811-b561c3bb8e20",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/u3l2cDoKVJ01.jpg",
               "sortOrder": 5,
               "description": "",
@@ -1125,7 +1125,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-69c7-7e57-945f-7e99de3286c8",
+              "id": "01a2a6bf-427c-70a5-9420-a4e313a74ac1",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/h36kO4N1ZuJP.jpg",
               "sortOrder": 6,
               "description": "",
@@ -1144,7 +1144,7 @@
       "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
       "roomInfo": "",
       "usageGuide": "",
-      "group": "온돌10평",
+      "group": "온돌10평(오션뷰)",
       "size": 33.06,
       "baseOccupancy": 3,
       "maxOccupancy": 4,
@@ -1212,7 +1212,7 @@
         {
           "thumbnail": [
             {
-              "id": "01a2a5ff-0722-7796-9961-da949be0b220",
+              "id": "01a2a6bf-422b-7b54-ab22-7bb8b9c95a2e",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/tNFEPH4l0nXx.jpg",
               "sortOrder": 1,
               "description": "",
@@ -1222,7 +1222,7 @@
           ],
           "interior": [
             {
-              "id": "01a2a5ff-0722-77f5-87d6-f53f59bf27fa",
+              "id": "01a2a6bf-422b-7b77-aeeb-d746ccbd8c10",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/q5Qplyw8Zxk3.jpg",
               "sortOrder": 2,
               "description": "",
@@ -1230,7 +1230,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a5ff-0722-7806-8d3b-5c0c9847a5a8",
+              "id": "01a2a6bf-422b-7b90-b9bb-7ccda28f7ca9",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/Le7SapCRwkYV.jpg",
               "sortOrder": 3,
               "description": "",
@@ -1238,7 +1238,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a5ff-0722-7825-a6ff-5f7721805b3f",
+              "id": "01a2a6bf-422b-7b9e-85db-12e0b7555458",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/68cBRxzK3DTg.jpg",
               "sortOrder": 4,
               "description": "",
@@ -1246,7 +1246,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a5ff-0722-7846-9fb7-a49e6f1dedee",
+              "id": "01a2a6bf-422b-7bb6-9306-9ec645ea4d59",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/aeTujVHBgCt3.jpg",
               "sortOrder": 5,
               "description": "",
@@ -1254,7 +1254,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a5ff-0722-7905-a55c-4bca572fe7b2",
+              "id": "01a2a6bf-422b-7cd7-9985-6e920aa65380",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/3WJtoukmh2Hq.jpg",
               "sortOrder": 6,
               "description": "",
@@ -1273,7 +1273,7 @@
       "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
       "roomInfo": "",
       "usageGuide": "",
-      "group": "온돌10평",
+      "group": "온돌10평(오션뷰)",
       "size": 33.06,
       "baseOccupancy": 3,
       "maxOccupancy": 4,
@@ -1341,7 +1341,7 @@
         {
           "thumbnail": [
             {
-              "id": "01a2a61a-6b64-7a1e-b6ed-653395870d56",
+              "id": "01a2a711-c435-71bf-be9b-d380ab81410c",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/ZoezBCvPpntc.jpg",
               "sortOrder": 1,
               "description": "",
@@ -1351,7 +1351,7 @@
           ],
           "interior": [
             {
-              "id": "01a2a61a-6b64-7a53-ba96-b877d7f625b3",
+              "id": "01a2a711-c435-72af-b573-531d1a67bb62",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/QflhIKEHLitX.jpg",
               "sortOrder": 2,
               "description": "",
@@ -1359,7 +1359,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-6b64-7a5f-b9a2-eea3a3be520c",
+              "id": "01a2a711-c435-72d7-b232-623724a9cacd",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/EoRhmniUI6Me.jpg",
               "sortOrder": 3,
               "description": "",
@@ -1367,7 +1367,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-6b64-7a9a-ab03-f48b3842f120",
+              "id": "01a2a711-c435-73c0-8a76-b433e799a25e",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/H3WhL2nB7G8Y.jpg",
               "sortOrder": 4,
               "description": "",
@@ -1375,7 +1375,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-6b64-7aa9-999e-22c27a74996d",
+              "id": "01a2a711-c435-73db-b89d-b954f1d3f5e8",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/85E4cNxSt1yo.jpg",
               "sortOrder": 5,
               "description": "",
@@ -1383,7 +1383,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-6b64-7ad4-b042-1f801bcf6b5f",
+              "id": "01a2a711-c435-74ad-96fc-466a529b1210",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/Bj6iyYvAGE9a.jpg",
               "sortOrder": 6,
               "description": "",
@@ -1402,7 +1402,7 @@
       "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
       "roomInfo": "",
       "usageGuide": "",
-      "group": "온돌10평",
+      "group": "온돌10평(오션뷰)",
       "size": 33.06,
       "baseOccupancy": 3,
       "maxOccupancy": 4,
@@ -1470,7 +1470,7 @@
         {
           "thumbnail": [
             {
-              "id": "01a2a61a-7071-7fcc-bffa-118039336b3f",
+              "id": "01a2a711-c4cf-7b80-979a-b189aaee0d2d",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/xgQN35eu2FIn.jpg",
               "sortOrder": 1,
               "description": "",
@@ -1480,7 +1480,7 @@
           ],
           "interior": [
             {
-              "id": "01a2a61a-7072-7083-9859-c12bb6ac8b70",
+              "id": "01a2a711-c4cf-7d3a-88d5-3d54effd7f11",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/HJ4mylWRwxYL.jpg",
               "sortOrder": 2,
               "description": "",
@@ -1488,7 +1488,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-7072-70dd-99de-d5e6301a9cca",
+              "id": "01a2a711-c4cf-7d4a-8e71-c38a29340149",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/7nS28D5lohm0.jpg",
               "sortOrder": 3,
               "description": "",
@@ -1496,7 +1496,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-7072-719c-96a4-839a931ade42",
+              "id": "01a2a711-c4cf-7d70-a2b4-53d0bcb1ff79",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/yKAzT8p0ednf.jpg",
               "sortOrder": 4,
               "description": "",
@@ -1504,7 +1504,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-7072-7241-9ad6-b96f2e97e7af",
+              "id": "01a2a711-c4cf-7dc4-aacc-928e7ead0159",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/zeFPk0sD6hi4.jpg",
               "sortOrder": 5,
               "description": "",
@@ -1512,7 +1512,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-7072-72a1-bede-d69720dbbc32",
+              "id": "01a2a711-c4cf-7f59-9437-e090b6d87fb6",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/ShxP7u4MCZLm.jpg",
               "sortOrder": 6,
               "description": "",
@@ -1531,7 +1531,7 @@
       "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
       "roomInfo": "",
       "usageGuide": "",
-      "group": "온돌10평",
+      "group": "온돌10평(오션뷰)",
       "size": 33.06,
       "baseOccupancy": 3,
       "maxOccupancy": 4,
@@ -1599,7 +1599,7 @@
         {
           "thumbnail": [
             {
-              "id": "01a2a61a-6fad-7cfc-8efa-369d531fec53",
+              "id": "01a2a6bf-40e2-7d6c-9af6-5800cdb5a602",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/DmfLeEQaOV8H.jpg",
               "sortOrder": 1,
               "description": "",
@@ -1609,7 +1609,7 @@
           ],
           "interior": [
             {
-              "id": "01a2a61a-6fad-7e7d-9985-e12e7f09cc2d",
+              "id": "01a2a6bf-40e2-7d82-946a-095503f93d07",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/vPXGbFw7DQCI.jpg",
               "sortOrder": 2,
               "description": "",
@@ -1617,7 +1617,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-6fad-7e8a-bb0a-7f07ceb0b863",
+              "id": "01a2a6bf-40e2-7db2-8a66-af96c19f5891",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/r7EOwX1ZFhRC.jpg",
               "sortOrder": 3,
               "description": "",
@@ -1625,7 +1625,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-6fad-7fa9-b2f4-b98fc46f0b79",
+              "id": "01a2a6bf-40e2-7dbd-951b-303dc2d3085e",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/0EQi6g3fAuJ2.jpg",
               "sortOrder": 4,
               "description": "",
@@ -1633,7 +1633,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-6fad-7fb8-b9a4-452a0d3ce8ca",
+              "id": "01a2a6bf-40e2-7e08-aaeb-f2c7e4e937ab",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/V1JIcoeAW6G9.jpg",
               "sortOrder": 5,
               "description": "",
@@ -1641,7 +1641,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-6fad-7fef-b9bd-f7db9c9080e2",
+              "id": "01a2a6bf-40e2-7e1f-8611-cdaae51e3233",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/R3kaJQKyZVze.jpg",
               "sortOrder": 6,
               "description": "",
@@ -1660,7 +1660,7 @@
       "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
       "roomInfo": "",
       "usageGuide": "",
-      "group": "온돌10평",
+      "group": "온돌10평(오션뷰)",
       "size": 33.06,
       "baseOccupancy": 3,
       "maxOccupancy": 4,
@@ -1728,7 +1728,7 @@
         {
           "thumbnail": [
             {
-              "id": "01a2a61a-6af7-7439-ae43-c110242aa332",
+              "id": "01a2a6bf-4303-7c04-8b1a-64046b4d7b67",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/We4nCpmIjaP9.jpg",
               "sortOrder": 1,
               "description": "",
@@ -1738,7 +1738,7 @@
           ],
           "interior": [
             {
-              "id": "01a2a61a-6af7-7466-93d1-df838311e799",
+              "id": "01a2a6bf-4303-7c56-ba24-bbda9b7bade3",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/qSHL8mvDupxf.jpg",
               "sortOrder": 2,
               "description": "",
@@ -1746,7 +1746,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-6af7-74f3-b6f6-9b98ef7cd2f3",
+              "id": "01a2a6bf-4303-7c67-b285-1e061ca2dd38",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/IaKw0Or7gVhA.jpg",
               "sortOrder": 3,
               "description": "",
@@ -1754,7 +1754,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-6af7-752d-afb4-808e0b86c2ab",
+              "id": "01a2a6bf-4303-7c8d-a213-a2a2aefabc9c",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/sldS40Y8OXjL.jpg",
               "sortOrder": 4,
               "description": "",
@@ -1762,7 +1762,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-6af7-75c3-a74e-75daa68a9475",
+              "id": "01a2a6bf-4303-7cdc-96ce-f1ec4d03a022",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/UqbNQuEKp67V.jpg",
               "sortOrder": 5,
               "description": "",
@@ -1770,7 +1770,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-6af7-75e5-8da0-94c05ca5bbf3",
+              "id": "01a2a6bf-4303-7cec-a0c6-be20cb9bc426",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/2bU5ipuy3NgE.jpg",
               "sortOrder": 6,
               "description": "",
@@ -1789,7 +1789,7 @@
       "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
       "roomInfo": "",
       "usageGuide": "",
-      "group": "온돌10평",
+      "group": "온돌10평(오션뷰)",
       "size": 33.06,
       "baseOccupancy": 3,
       "maxOccupancy": 4,
@@ -1857,7 +1857,7 @@
         {
           "thumbnail": [
             {
-              "id": "01a2a5ff-0879-7a5b-863d-6028f7844647",
+              "id": "01a2a711-c554-7586-a0c1-d9f5347a2323",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/d1qEDaF0iL7x.jpg",
               "sortOrder": 1,
               "description": "",
@@ -1867,7 +1867,7 @@
           ],
           "interior": [
             {
-              "id": "01a2a5ff-0879-7abd-b4fe-946cd01e2cc5",
+              "id": "01a2a711-c554-7749-a22f-ebcaf9cf6e58",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/COTDaqPBjrf2.jpg",
               "sortOrder": 2,
               "description": "",
@@ -1875,7 +1875,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a5ff-0879-7ac9-a90f-bf3a4a77cf7b",
+              "id": "01a2a711-c554-7772-968f-ee9ab788b6ea",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/gnbFQyorDt8Z.jpg",
               "sortOrder": 3,
               "description": "",
@@ -1883,7 +1883,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a5ff-0879-7beb-a815-358ff4d70d79",
+              "id": "01a2a711-c554-7788-9773-1ad226fc9333",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/JxznIXYlPZwo.jpg",
               "sortOrder": 4,
               "description": "",
@@ -1891,7 +1891,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a5ff-0879-7c0c-a4a7-459ced7fbcc5",
+              "id": "01a2a711-c554-77b5-b2f5-5b3f514e1657",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/lTABG7HO2sEu.jpg",
               "sortOrder": 5,
               "description": "",
@@ -1899,7 +1899,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a5ff-0879-7c6e-a664-cd9069ff94eb",
+              "id": "01a2a711-c554-7825-9411-a7378ae7d3fe",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/V7QdBq3wSptF.jpg",
               "sortOrder": 6,
               "description": "",
@@ -1918,7 +1918,7 @@
       "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
       "roomInfo": "",
       "usageGuide": "",
-      "group": "온돌10평",
+      "group": "온돌10평(오션뷰)",
       "size": 33.06,
       "baseOccupancy": 3,
       "maxOccupancy": 4,
@@ -2047,7 +2047,7 @@
       "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
       "roomInfo": "",
       "usageGuide": "",
-      "group": "온돌10평",
+      "group": "온돌10평(오션뷰)",
       "size": 33.06,
       "baseOccupancy": 3,
       "maxOccupancy": 4,
@@ -2115,7 +2115,7 @@
         {
           "thumbnail": [
             {
-              "id": "01a2a61a-6a7d-7f2c-84da-c662a9604fdd",
+              "id": "01a2a6bf-43ce-78b4-9200-19a696693862",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/Flf4UWQEj7sn.jpg",
               "sortOrder": 1,
               "description": "",
@@ -2125,7 +2125,7 @@
           ],
           "interior": [
             {
-              "id": "01a2a61a-6a7d-7f60-a31c-b444f778b569",
+              "id": "01a2a6bf-43ce-7927-8f07-84897e35201d",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/8cehVD30xmAP.jpg",
               "sortOrder": 2,
               "description": "",
@@ -2133,7 +2133,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-6a7d-7f8e-b288-e35a443b4e53",
+              "id": "01a2a6bf-43ce-7986-ad12-04535c696243",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/RxubgA8Dh5Ly.jpg",
               "sortOrder": 3,
               "description": "",
@@ -2141,7 +2141,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-6a7d-7fc3-92d5-456285295931",
+              "id": "01a2a6bf-43ce-79a8-9ec5-b93185f3b71f",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/qlTc4FykV2jt.jpg",
               "sortOrder": 4,
               "description": "",
@@ -2149,7 +2149,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-6a7d-7ff7-b248-239aa4b2c8c8",
+              "id": "01a2a6bf-43ce-7bae-9b69-e4fa4a5a825f",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/3UzP2BbRifHs.jpg",
               "sortOrder": 5,
               "description": "",
@@ -2157,7 +2157,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-6a7e-7005-ac24-f4990587f6ea",
+              "id": "01a2a6bf-43ce-7c0b-9cb6-3325eaf19aa7",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/YDUQEs2TKJBy.jpg",
               "sortOrder": 6,
               "description": "",
@@ -2176,7 +2176,7 @@
       "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
       "roomInfo": "",
       "usageGuide": "",
-      "group": "온돌10평",
+      "group": "온돌10평(오션뷰)",
       "size": 33.06,
       "baseOccupancy": 3,
       "maxOccupancy": 4,
@@ -2305,7 +2305,7 @@
       "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
       "roomInfo": "",
       "usageGuide": "",
-      "group": "온돌10평",
+      "group": "온돌10평(오션뷰)",
       "size": 33.06,
       "baseOccupancy": 3,
       "maxOccupancy": 4,
@@ -2373,7 +2373,7 @@
         {
           "thumbnail": [
             {
-              "id": "01a2a61a-6c1b-7f10-8a37-1b4ef74e564e",
+              "id": "01a2a6bf-437a-733d-85ea-00fd5eb203a6",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/Yvns4XaHkGl8.jpg",
               "sortOrder": 1,
               "description": "",
@@ -2383,7 +2383,7 @@
           ],
           "interior": [
             {
-              "id": "01a2a61a-6c1b-7f29-a875-9f431e295288",
+              "id": "01a2a6bf-437a-737a-9c73-0df5e0ee00d0",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/VpsWg1G7iZbY.jpg",
               "sortOrder": 2,
               "description": "",
@@ -2391,7 +2391,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-6c1b-7ff3-8c2c-168601d0e5fe",
+              "id": "01a2a6bf-437a-7388-909b-d9bbc2faf0ef",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/V5bWKuwk6HAo.jpg",
               "sortOrder": 3,
               "description": "",
@@ -2399,7 +2399,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-6c1c-7024-a3cb-3039eb6d9f5a",
+              "id": "01a2a6bf-437a-73b5-92af-100fa0250151",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/DU3kVcKwTSOY.jpg",
               "sortOrder": 4,
               "description": "",
@@ -2407,7 +2407,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-6c1c-7032-9198-92b1722495c9",
+              "id": "01a2a6bf-437a-73c5-8456-4d5579d0d2ef",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/1oQUAmS2Xqf0.jpg",
               "sortOrder": 5,
               "description": "",
@@ -2415,7 +2415,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-6c1c-705c-8745-5bb8fe9113ae",
+              "id": "01a2a6bf-437a-73e0-a5d7-8bdfa3289b5f",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/inqY8mhMj2PG.jpg",
               "sortOrder": 6,
               "description": "",
@@ -2434,7 +2434,7 @@
       "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
       "roomInfo": "",
       "usageGuide": "",
-      "group": "온돌10평",
+      "group": "온돌10평(오션뷰)",
       "size": 33.06,
       "baseOccupancy": 3,
       "maxOccupancy": 4,
@@ -2563,7 +2563,7 @@
       "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
       "roomInfo": "",
       "usageGuide": "",
-      "group": "온돌10평",
+      "group": "온돌10평(오션뷰)",
       "size": 33.06,
       "baseOccupancy": 3,
       "maxOccupancy": 4,
@@ -2631,7 +2631,7 @@
         {
           "thumbnail": [
             {
-              "id": "01a2a61a-6d63-7552-8baf-d2e0c73d2a51",
+              "id": "01a2a6bf-4539-79db-be10-44b1bc7ce83a",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/twjEAq2kLClu.jpg",
               "sortOrder": 1,
               "description": "",
@@ -2641,7 +2641,7 @@
           ],
           "interior": [
             {
-              "id": "01a2a61a-6d63-75c3-876b-687e0ae1ea31",
+              "id": "01a2a6bf-4539-79f9-b17b-80c01e57c486",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/1ACpBUEY9WHf.jpg",
               "sortOrder": 2,
               "description": "",
@@ -2649,7 +2649,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-6d63-7644-9665-e86eff5c689d",
+              "id": "01a2a6bf-4539-7a3d-9792-347b74a36294",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/EoYRCMJPhsy4.jpg",
               "sortOrder": 3,
               "description": "",
@@ -2657,7 +2657,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-6d63-7662-92da-c80dee48c4c6",
+              "id": "01a2a6bf-4539-7a49-8a7b-8982a3c2bcc2",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/FYPOAnvtiq86.jpg",
               "sortOrder": 4,
               "description": "",
@@ -2665,7 +2665,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-6d63-76ba-a636-28edfe6bb0b3",
+              "id": "01a2a6bf-4539-7a79-b6be-a55ef6119d36",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/3YSGdrya4zQj.jpg",
               "sortOrder": 5,
               "description": "",
@@ -2673,7 +2673,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-6d63-7735-aa2c-495cf9afae8b",
+              "id": "01a2a6bf-4539-7a90-aea1-4bed440a633e",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/R1JBYMW0cXGb.jpg",
               "sortOrder": 6,
               "description": "",
@@ -2681,7 +2681,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-6d63-77bc-84be-d494d0916695",
+              "id": "01a2a6bf-4539-7a9b-9b05-3e325ce40d0f",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/zgSMy9oLUKd2.jpg",
               "sortOrder": 7,
               "description": "",
@@ -2700,7 +2700,7 @@
       "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
       "roomInfo": "",
       "usageGuide": "",
-      "group": "온돌10평",
+      "group": "온돌10평(오션뷰)",
       "size": 33.06,
       "baseOccupancy": 3,
       "maxOccupancy": 4,
@@ -2837,7 +2837,7 @@
       "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
       "roomInfo": "",
       "usageGuide": "",
-      "group": "온돌10평",
+      "group": "온돌10평(오션뷰)",
       "size": 33.06,
       "baseOccupancy": 3,
       "maxOccupancy": 4,
@@ -2905,7 +2905,7 @@
         {
           "thumbnail": [
             {
-              "id": "01a2a61a-71f3-78f7-b823-56b1defcdb3f",
+              "id": "01a2a6bf-4709-7ac2-a8cc-b0d32f2925f3",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/WzfnVSXBPle2.jpg",
               "sortOrder": 1,
               "description": "",
@@ -2915,7 +2915,7 @@
           ],
           "interior": [
             {
-              "id": "01a2a61a-71f3-7943-ba6f-d5fdcb162ad8",
+              "id": "01a2a6bf-4709-7cd4-acef-7a89721a625c",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/jmoShEa42JiV.jpg",
               "sortOrder": 2,
               "description": "",
@@ -2923,7 +2923,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-71f3-794e-ac80-92871db05dee",
+              "id": "01a2a6bf-4709-7d11-aa42-427fe209979c",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/eLUuvMZrDiJG.jpg",
               "sortOrder": 3,
               "description": "",
@@ -2931,7 +2931,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-71f3-7965-8807-2f0029ac51b1",
+              "id": "01a2a6bf-4709-7e5a-9693-f009bf985f15",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/mIoLnY89DPkG.jpg",
               "sortOrder": 4,
               "description": "",
@@ -2939,7 +2939,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-71f3-7aba-a1c0-c64d43594a6c",
+              "id": "01a2a6bf-4709-7e7d-acee-21440c69665e",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/tDzXSYKI1q43.jpg",
               "sortOrder": 5,
               "description": "",
@@ -2947,7 +2947,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-71f3-7ac6-a0bc-08e0251098f5",
+              "id": "01a2a6bf-4709-7eac-9de6-312e6498370b",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/uY047SKsyj8t.jpg",
               "sortOrder": 6,
               "description": "",
@@ -2966,7 +2966,7 @@
       "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
       "roomInfo": "",
       "usageGuide": "",
-      "group": "온돌10평",
+      "group": "온돌10평(오션뷰)",
       "size": 33.06,
       "baseOccupancy": 3,
       "maxOccupancy": 4,
@@ -3095,7 +3095,7 @@
       "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
       "roomInfo": "",
       "usageGuide": "",
-      "group": "침실10평",
+      "group": "침실10평(오션뷰)",
       "size": 33.06,
       "baseOccupancy": 2,
       "maxOccupancy": 3,
@@ -3164,7 +3164,7 @@
         {
           "thumbnail": [
             {
-              "id": "01a2a61a-6bab-7d4f-bdfc-4dc386eaf5e2",
+              "id": "01a2a6bf-4426-708c-9040-fb49bdb910fb",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/GYbAQcMyHXwn.jpg",
               "sortOrder": 1,
               "description": "",
@@ -3174,7 +3174,7 @@
           ],
           "interior": [
             {
-              "id": "01a2a61a-6bab-7f0a-8636-a74f5c0f08e3",
+              "id": "01a2a6bf-4426-71f5-b621-a939fdeeaa53",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/DHeYKwalCfhN.jpg",
               "sortOrder": 2,
               "description": "",
@@ -3182,7 +3182,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-6bab-7f21-9763-90f8cf30392e",
+              "id": "01a2a6bf-4426-7230-9042-1bd76e3d4fc9",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/5jI2ndXFgbk8.jpg",
               "sortOrder": 3,
               "description": "",
@@ -3190,7 +3190,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-6bac-7128-97e1-9cca97ba5b07",
+              "id": "01a2a6bf-4426-7272-87b6-54a5a8c35546",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/JX2DeZ8GhI9k.jpg",
               "sortOrder": 4,
               "description": "",
@@ -3198,7 +3198,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-6bac-7146-8543-bee6692c5cdf",
+              "id": "01a2a6bf-4426-7282-947a-7a00a016fbfb",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/nl24NshXMCxF.jpg",
               "sortOrder": 5,
               "description": "",
@@ -3206,7 +3206,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-6bac-71cd-b726-7be72ab743ec",
+              "id": "01a2a6bf-4426-729f-b15a-285b0337fec1",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/rAv5LCgtGmE6.jpg",
               "sortOrder": 6,
               "description": "",
@@ -3214,7 +3214,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-6bac-7234-9f0b-b5ee0067ba1e",
+              "id": "01a2a6bf-4426-72bc-9197-6c2246e95c97",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/ZXOF7uj8YVat.jpg",
               "sortOrder": 7,
               "description": "",
@@ -3222,7 +3222,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-6bac-72a8-a0ea-4726ec30868b",
+              "id": "01a2a6bf-4426-72f0-ac5a-58be68cdc237",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/kKhN05aQDPzA.jpg",
               "sortOrder": 8,
               "description": "",
@@ -3241,7 +3241,7 @@
       "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
       "roomInfo": "",
       "usageGuide": "",
-      "group": "침실10평",
+      "group": "침실10평(오션뷰)",
       "size": 33.06,
       "baseOccupancy": 2,
       "maxOccupancy": 3,
@@ -3387,7 +3387,7 @@
       "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
       "roomInfo": "",
       "usageGuide": "",
-      "group": "침실10평",
+      "group": "침실10평(오션뷰)",
       "size": 33.06,
       "baseOccupancy": 2,
       "maxOccupancy": 3,
@@ -3456,7 +3456,7 @@
         {
           "thumbnail": [
             {
-              "id": "01a2a61a-6e49-79e5-a94e-15d201228754",
+              "id": "01a2a711-c5f3-74e2-a4ae-bc552475348f",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/ptYPh4aX068D.jpg",
               "sortOrder": 1,
               "description": "",
@@ -3466,7 +3466,7 @@
           ],
           "interior": [
             {
-              "id": "01a2a61a-6e49-7baf-af96-f256248391a1",
+              "id": "01a2a711-c5f3-7511-9c47-83c23892a602",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/avGABJjs6tre.jpg",
               "sortOrder": 2,
               "description": "",
@@ -3474,7 +3474,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-6e49-7d2a-a014-c5a13a2a4305",
+              "id": "01a2a711-c5f3-751f-9fc9-f012e2d69df1",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/4a073WEOwU8Z.jpg",
               "sortOrder": 3,
               "description": "",
@@ -3482,7 +3482,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-6e49-7db5-91cc-c30fdb35cad3",
+              "id": "01a2a711-c5f3-75a2-99fa-7243d35c0838",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/1s0GjVflzai2.jpg",
               "sortOrder": 4,
               "description": "",
@@ -3490,7 +3490,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-6e49-7de3-b242-7b2dcda63720",
+              "id": "01a2a711-c5f3-75ad-9151-97f5c1fbc468",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/BlPZqwENjYxu.jpg",
               "sortOrder": 5,
               "description": "",
@@ -3498,7 +3498,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-6e49-7ebc-8c02-8257bae4bddf",
+              "id": "01a2a711-c5f3-75c6-8758-5db2be6b7474",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/iSfHZ8TGxl1U.jpg",
               "sortOrder": 6,
               "description": "",
@@ -3506,7 +3506,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-6e49-7f7d-9cc2-9e9a66704508",
+              "id": "01a2a711-c5f3-75ea-a9be-1c398a6fe6b2",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/azsYORlDMwXP.jpg",
               "sortOrder": 7,
               "description": "",
@@ -3514,7 +3514,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-6e4a-70a2-8fdf-95713c9ea94b",
+              "id": "01a2a711-c5f3-7600-847e-865b6e606f99",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/oiH7c3u6NTAv.jpg",
               "sortOrder": 8,
               "description": "",
@@ -3533,7 +3533,7 @@
       "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
       "roomInfo": "",
       "usageGuide": "",
-      "group": "침실10평",
+      "group": "침실10평(오션뷰)",
       "size": 33.06,
       "baseOccupancy": 2,
       "maxOccupancy": 3,
@@ -3602,7 +3602,7 @@
         {
           "thumbnail": [
             {
-              "id": "01a2a61a-6c8c-7bcc-b913-633e36efd184",
+              "id": "01a2a711-c684-788b-bbca-9eaf28fefa39",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/9CMJAxlNgT4f.jpg",
               "sortOrder": 1,
               "description": "",
@@ -3612,7 +3612,7 @@
           ],
           "interior": [
             {
-              "id": "01a2a61a-6c8c-7bf5-9794-16e77cd9205a",
+              "id": "01a2a711-c684-79f8-9dc6-bc069110f2dd",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/x1c3N80bqDEj.jpg",
               "sortOrder": 2,
               "description": "",
@@ -3620,7 +3620,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-6c8c-7c1c-bcaf-4c75f8afa4dc",
+              "id": "01a2a711-c684-7a52-a785-3cecabf6312c",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/uO9Fh0wvXdnK.jpg",
               "sortOrder": 3,
               "description": "",
@@ -3628,7 +3628,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-6c8c-7c2b-8f15-ea762293d553",
+              "id": "01a2a711-c684-7a63-94ee-f57c6c63973b",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/uaUW5x7owZY0.jpg",
               "sortOrder": 4,
               "description": "",
@@ -3636,7 +3636,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-6c8c-7c7c-a946-7472184a2794",
+              "id": "01a2a711-c684-7a7d-b600-c51182e3ef22",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/SlGVwzj396cT.jpg",
               "sortOrder": 5,
               "description": "",
@@ -3644,7 +3644,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-6c8c-7c88-8230-57ff734d4536",
+              "id": "01a2a711-c684-7a96-8552-ee4376ef793b",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/DcJXAYgrqzGZ.jpg",
               "sortOrder": 6,
               "description": "",
@@ -3652,7 +3652,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-6c8c-7cc0-a2fd-6f88a787e67c",
+              "id": "01a2a711-c684-7abc-9696-553715830ce9",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/JCbhEOqiQSev.jpg",
               "sortOrder": 7,
               "description": "",
@@ -3660,7 +3660,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-6c8c-7cca-8d14-3da8ae743258",
+              "id": "01a2a711-c684-7ac9-82ae-212522894018",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/7uaDBAliI6J5.jpg",
               "sortOrder": 8,
               "description": "",
@@ -3679,7 +3679,7 @@
       "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
       "roomInfo": "",
       "usageGuide": "",
-      "group": "침실10평",
+      "group": "침실10평(오션뷰)",
       "size": 33.06,
       "baseOccupancy": 2,
       "maxOccupancy": 3,
@@ -3748,7 +3748,7 @@
         {
           "thumbnail": [
             {
-              "id": "01a2a61a-6f11-7fa4-8531-7226d1b72281",
+              "id": "01a2a6bf-45ca-7d96-827c-b7254c0788f8",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/K2fLqd8MIelx.jpg",
               "sortOrder": 1,
               "description": "",
@@ -3758,7 +3758,7 @@
           ],
           "interior": [
             {
-              "id": "01a2a61a-6f12-7123-98c3-ada9cc8bf9e2",
+              "id": "01a2a6bf-45ca-7dba-97f8-db46457417cf",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/cACD6pgYb5hz.jpg",
               "sortOrder": 2,
               "description": "",
@@ -3766,7 +3766,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-6f12-7193-bf54-1018e10568e5",
+              "id": "01a2a6bf-45ca-7dde-a795-54affe37deb9",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/GJ5ry9AxcKaf.jpg",
               "sortOrder": 3,
               "description": "",
@@ -3774,7 +3774,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-6f12-71af-9619-ec8b0aee86ca",
+              "id": "01a2a6bf-45ca-7e59-a7bc-308f26300d11",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/NEtenPH7o39k.jpg",
               "sortOrder": 4,
               "description": "",
@@ -3782,7 +3782,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-6f12-71df-a66f-f5a8b32945ec",
+              "id": "01a2a6bf-45ca-7ecd-b643-51a7cf51f632",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/KkipgX4PqmcE.jpg",
               "sortOrder": 5,
               "description": "",
@@ -3790,7 +3790,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-6f12-71f7-869c-6937b746c4fa",
+              "id": "01a2a6bf-45ca-7f27-9eb2-40129820a8af",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/vHAOmh1zPMfj.jpg",
               "sortOrder": 6,
               "description": "",
@@ -3798,7 +3798,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-6f12-7209-b2d6-518825e9174d",
+              "id": "01a2a6bf-45ca-7f40-9af9-56ea870a6c2c",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/CotrT4ZgFeaL.jpg",
               "sortOrder": 7,
               "description": "",
@@ -3806,7 +3806,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-6f12-7244-a1e6-e02f4db296eb",
+              "id": "01a2a6bf-45ca-7f9a-a719-54fb759f8dcb",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/TKPgVGO1BtQ2.jpg",
               "sortOrder": 8,
               "description": "",
@@ -3825,7 +3825,7 @@
       "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
       "roomInfo": "",
       "usageGuide": "",
-      "group": "침실10평",
+      "group": "침실10평(오션뷰)",
       "size": 33.06,
       "baseOccupancy": 2,
       "maxOccupancy": 3,
@@ -3971,7 +3971,7 @@
       "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
       "roomInfo": "",
       "usageGuide": "",
-      "group": "침실10평",
+      "group": "침실10평(오션뷰)",
       "size": 33.06,
       "baseOccupancy": 2,
       "maxOccupancy": 3,
@@ -4040,7 +4040,7 @@
         {
           "thumbnail": [
             {
-              "id": "01a2a61a-6ce0-7ca4-ab11-c276b5632de1",
+              "id": "01a2a6bf-46a7-769c-92c5-1aafe624b652",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/jbl6IZHo2W0u.jpg",
               "sortOrder": 1,
               "description": "",
@@ -4050,7 +4050,7 @@
           ],
           "interior": [
             {
-              "id": "01a2a61a-6ce0-7d9f-a864-ef854feda316",
+              "id": "01a2a6bf-46a7-76ea-888f-5b04b8909fb5",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/bygAfvnDrexS.jpg",
               "sortOrder": 2,
               "description": "",
@@ -4058,7 +4058,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-6ce0-7dbb-b023-5531717e50c8",
+              "id": "01a2a6bf-46a7-7714-acad-795b9cc7f143",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/Vg3FYu608L7f.jpg",
               "sortOrder": 3,
               "description": "",
@@ -4066,7 +4066,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-6ce0-7dd3-815d-b6b60a757f87",
+              "id": "01a2a6bf-46a7-772c-824a-9af5b5cfc452",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/RHYMhe82sQ0n.jpg",
               "sortOrder": 4,
               "description": "",
@@ -4074,7 +4074,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-6ce0-7e2f-b172-113349dff499",
+              "id": "01a2a6bf-46a7-777e-bc61-5d23e4d3b05d",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/NagkjeGvmVhb.jpg",
               "sortOrder": 5,
               "description": "",
@@ -4082,7 +4082,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-6ce0-7e3a-80fe-b2baf2438855",
+              "id": "01a2a6bf-46a7-77ab-988e-54fa5725b9ef",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/Vnsr2C6e0kjA.jpg",
               "sortOrder": 6,
               "description": "",
@@ -4090,7 +4090,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-6ce0-7e60-8e34-29bcd371a909",
+              "id": "01a2a6bf-46a7-789e-9251-0e364d6ae94a",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/yW4xjAg1EKve.jpg",
               "sortOrder": 7,
               "description": "",
@@ -4098,7 +4098,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-6ce0-7e7f-984e-3ae367a9df53",
+              "id": "01a2a6bf-46a7-7992-bd7f-fde3840c4248",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/Q3CETnm8AMzr.jpg",
               "sortOrder": 8,
               "description": "",
@@ -4117,7 +4117,7 @@
       "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
       "roomInfo": "",
       "usageGuide": "",
-      "group": "침실10평",
+      "group": "침실10평(오션뷰)",
       "size": 33.06,
       "baseOccupancy": 2,
       "maxOccupancy": 3,
@@ -4186,7 +4186,7 @@
         {
           "thumbnail": [
             {
-              "id": "01a2a61a-733f-79f4-a093-fc8d563d760f",
+              "id": "01a2a6bf-47be-70ec-970f-5ce126cec7d4",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/YZAS9NczBDP4.jpg",
               "sortOrder": 1,
               "description": "",
@@ -4196,7 +4196,7 @@
           ],
           "interior": [
             {
-              "id": "01a2a61a-733f-7a46-9706-9312c6b5c32c",
+              "id": "01a2a6bf-47be-711f-807b-b745161fe6da",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/Fqhan93CsDXN.jpg",
               "sortOrder": 2,
               "description": "",
@@ -4204,7 +4204,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-733f-7a54-8877-006a086125e3",
+              "id": "01a2a6bf-47be-7132-bda7-345fc55c4d65",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/98QK2Fi1EmLT.jpg",
               "sortOrder": 3,
               "description": "",
@@ -4212,7 +4212,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-733f-7ac1-93c2-99bfa8b9f860",
+              "id": "01a2a6bf-47be-7152-b4a8-1c5998da3d23",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/XihLbBlafWcm.jpg",
               "sortOrder": 4,
               "description": "",
@@ -4220,7 +4220,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-733f-7adb-9f42-e9a57959a06f",
+              "id": "01a2a6bf-47be-7191-a4d6-944aa0206fa0",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/VUfrmBN6Qj8u.jpg",
               "sortOrder": 5,
               "description": "",
@@ -4228,7 +4228,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-733f-7af7-888a-c1b779a5667e",
+              "id": "01a2a6bf-47be-71ba-82a0-dcc4577f697b",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/6a1kEfpZhOW9.jpg",
               "sortOrder": 6,
               "description": "",
@@ -4236,7 +4236,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-733f-7b01-a4fd-4eaaed85e13e",
+              "id": "01a2a6bf-47be-71c8-956f-76a04b77776b",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/J8XNDOHMyYW0.jpg",
               "sortOrder": 7,
               "description": "",
@@ -4244,7 +4244,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-733f-7b41-8506-ab6592e0a223",
+              "id": "01a2a6bf-47be-71f2-8d99-fe68c5b11fa5",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/LpEmCuveM6Yr.jpg",
               "sortOrder": 8,
               "description": "",
@@ -4263,7 +4263,7 @@
       "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
       "roomInfo": "",
       "usageGuide": "",
-      "group": "침실10평",
+      "group": "침실10평(오션뷰)",
       "size": 33.06,
       "baseOccupancy": 2,
       "maxOccupancy": 3,
@@ -4332,7 +4332,7 @@
         {
           "thumbnail": [
             {
-              "id": "01a2a61a-7010-7c74-86f9-c5bb85e33f73",
+              "id": "01a2a6bf-464e-7a1c-b5ac-4de30247c278",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/OL8ZjAtqwQHe.jpg",
               "sortOrder": 1,
               "description": "",
@@ -4342,7 +4342,7 @@
           ],
           "interior": [
             {
-              "id": "01a2a61a-7010-7d2c-aaf6-44bca021a69b",
+              "id": "01a2a6bf-464e-7e10-b5a5-eb1ff7bb0bf5",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/9NLWt4XjHTKe.jpg",
               "sortOrder": 2,
               "description": "",
@@ -4350,7 +4350,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-7010-7db3-9552-cd8ce35e4936",
+              "id": "01a2a6bf-464e-7ebb-a13a-cbf7aa5b4f59",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/SkPD34VBixWl.jpg",
               "sortOrder": 3,
               "description": "",
@@ -4358,7 +4358,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-7010-7ddd-ba32-5b0047c2728d",
+              "id": "01a2a6bf-464e-7eec-8b40-f629260e2ac3",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/Txsu6z9ZgcR1.jpg",
               "sortOrder": 4,
               "description": "",
@@ -4366,7 +4366,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-7010-7e84-b793-dd700ee82689",
+              "id": "01a2a6bf-464f-7035-a647-839a18143520",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/6FYodHUaM1fI.jpg",
               "sortOrder": 5,
               "description": "",
@@ -4374,7 +4374,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-7010-7eda-ab68-08d2247bda94",
+              "id": "01a2a6bf-464f-7051-9166-6c73d13a530b",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/93bg87lAKX6F.jpg",
               "sortOrder": 6,
               "description": "",
@@ -4382,7 +4382,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-7010-7f60-a446-7bd0ea2fe8e9",
+              "id": "01a2a6bf-464f-71be-a458-7737abe5164b",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/TnbkIlGoCmAL.jpg",
               "sortOrder": 7,
               "description": "",
@@ -4390,7 +4390,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-7011-7020-a59d-14af5ebf0f03",
+              "id": "01a2a6bf-464f-72ba-9f80-167f0d76ccac",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/Y1KzdvhSqAM3.jpg",
               "sortOrder": 8,
               "description": "",
@@ -4618,7 +4618,7 @@
         {
           "thumbnail": [
             {
-              "id": "01a2a61a-70b8-7a34-bb26-f3f9e0402a6a",
+              "id": "01a2a6bf-4816-7e35-99b8-719018580971",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/cXu6fgNSyP2r.jpg",
               "sortOrder": 1,
               "description": "",
@@ -4628,7 +4628,7 @@
           ],
           "interior": [
             {
-              "id": "01a2a61a-70b8-7a4e-9335-60fafb4891db",
+              "id": "01a2a6bf-4816-7e8c-8ea4-31b1fb11300a",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/7ZV3JX2q4mBn.jpg",
               "sortOrder": 2,
               "description": "",
@@ -4636,7 +4636,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-70b8-7a7c-898d-ddb89bc907e5",
+              "id": "01a2a6bf-4816-7e9f-9c39-3e2b19d3520f",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/pH1JfsQXq9Vk.jpg",
               "sortOrder": 3,
               "description": "",
@@ -4644,7 +4644,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-70b8-7a96-b45e-8d8e34349cea",
+              "id": "01a2a6bf-4816-7ee3-ba26-b82936313cb7",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/qv5r4xEgSLID.jpg",
               "sortOrder": 4,
               "description": "",
@@ -4652,7 +4652,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-70b8-7aa4-b0c8-5109a9cd7c82",
+              "id": "01a2a6bf-4816-7efb-bb9d-3c37c8a52360",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/HDvnumFbYC8p.jpg",
               "sortOrder": 5,
               "description": "",
@@ -4660,7 +4660,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-70b8-7ad2-a0c5-aa3a44f0bf73",
+              "id": "01a2a6bf-4816-7f23-a2a1-dd320862bbb1",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/iQB9seEMUVuK.jpg",
               "sortOrder": 6,
               "description": "",
@@ -4668,7 +4668,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-70b8-7aeb-8a7e-49a17e7f4628",
+              "id": "01a2a6bf-4816-7f4a-8c23-07d116c9f6ad",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/szR02Sy4vqMH.jpg",
               "sortOrder": 7,
               "description": "",
@@ -4750,7 +4750,7 @@
         {
           "thumbnail": [
             {
-              "id": "01a2a61a-6f5b-7a9a-ba67-d3189f603347",
+              "id": "01a2a6bf-4861-7017-b225-1ed385a7c958",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/VGZsDKYjhegU.jpg",
               "sortOrder": 1,
               "description": "",
@@ -4760,7 +4760,7 @@
           ],
           "interior": [
             {
-              "id": "01a2a61a-6f5b-7b66-b7a9-90124e55c334",
+              "id": "01a2a6bf-4861-7040-b90a-447bc49a1082",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/w9ZE7m8yh1R5.jpg",
               "sortOrder": 2,
               "description": "",
@@ -4768,7 +4768,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-6f5b-7ba0-bc39-0e2947a6fc76",
+              "id": "01a2a6bf-4861-705c-aef7-8b29c70f9f7c",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/Iu5zSGfTgo1h.jpg",
               "sortOrder": 3,
               "description": "",
@@ -4776,7 +4776,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-6f5b-7bd4-93b1-c71059a53f7a",
+              "id": "01a2a6bf-4861-725b-817f-f17cd31bbd63",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/IMKLESRlOBbj.jpg",
               "sortOrder": 4,
               "description": "",
@@ -4784,7 +4784,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-6f5b-7c6b-8f47-36c894e9af51",
+              "id": "01a2a6bf-4861-72f0-b078-f9d4589e4eba",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/kBEwM4TC9QGi.jpg",
               "sortOrder": 5,
               "description": "",
@@ -4792,7 +4792,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-6f5b-7e02-98e2-e3975b825569",
+              "id": "01a2a6bf-4861-7303-a501-88cbdc054f13",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/qU1faZ4mJXIh.jpg",
               "sortOrder": 6,
               "description": "",
@@ -4874,7 +4874,7 @@
         {
           "thumbnail": [
             {
-              "id": "01a2a5ff-0f4b-7da2-aea9-fd02d6a3b438",
+              "id": "01a2a6bf-48b1-7b25-8b41-a90310890fb3",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/DSk8bCFc6EAN.jpg",
               "sortOrder": 1,
               "description": "",
@@ -4884,7 +4884,7 @@
           ],
           "interior": [
             {
-              "id": "01a2a5ff-0f4b-7e04-b2e2-5aaacb46a463",
+              "id": "01a2a6bf-48b1-7ddc-85b4-c3a2f705b2c0",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/TlJA3qNexR0d.jpg",
               "sortOrder": 2,
               "description": "",
@@ -4892,7 +4892,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a5ff-0f4b-7e1b-9048-993aea6aacfa",
+              "id": "01a2a6bf-48b1-7e4c-9c06-b0a5f1087b92",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/cQefnaFAkSC3.jpg",
               "sortOrder": 3,
               "description": "",
@@ -4900,7 +4900,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a5ff-0f4b-7e5b-b6d9-99cdea36816a",
+              "id": "01a2a6bf-48b1-7ec6-a3ca-a34d974e1bb7",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/RJDCytKHvIQG.jpg",
               "sortOrder": 4,
               "description": "",
@@ -4908,7 +4908,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a5ff-0f4b-7e6e-9bc6-a38a86c69f57",
+              "id": "01a2a6bf-48b1-7f22-93ee-ff92ccab125b",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/A5HJWlTMtcXq.jpg",
               "sortOrder": 5,
               "description": "",
@@ -4916,7 +4916,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a5ff-0f4b-7ec1-8b3c-2bc09869c64f",
+              "id": "01a2a6bf-48b1-7f87-8106-235abed78060",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/6Xesb9nESMpC.jpg",
               "sortOrder": 6,
               "description": "",
@@ -5130,7 +5130,7 @@
         {
           "thumbnail": [
             {
-              "id": "01a2a5ff-0ef9-765c-942b-76c33de822e9",
+              "id": "01a2a6bf-494f-7dbf-aed2-b32b5880bce6",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/yLFecsKl4nGq.jpg",
               "sortOrder": 1,
               "description": "",
@@ -5140,7 +5140,7 @@
           ],
           "interior": [
             {
-              "id": "01a2a5ff-0ef9-76a0-ae18-06bc875050cb",
+              "id": "01a2a6bf-494f-7e3f-9421-bbf0b79aab28",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/hH5iMlIY20Uq.jpg",
               "sortOrder": 2,
               "description": "",
@@ -5148,7 +5148,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a5ff-0ef9-76f5-bfb8-0c1378531b1f",
+              "id": "01a2a6bf-494f-7e5d-b30d-0ded6c4297e9",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/YbdL2u0xsKZX.jpg",
               "sortOrder": 3,
               "description": "",
@@ -5156,7 +5156,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a5ff-0ef9-775a-ace6-cd1d8ac91651",
+              "id": "01a2a6bf-494f-7ea6-ac84-c5b3e4f4ea46",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/hxEqQH0AWPub.jpg",
               "sortOrder": 4,
               "description": "",
@@ -5164,7 +5164,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a5ff-0ef9-7765-b3b8-9d566c744d91",
+              "id": "01a2a6bf-494f-7ebb-90c0-d180cac1d58f",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/ph3SvKtNn7HV.jpg",
               "sortOrder": 5,
               "description": "",
@@ -5172,7 +5172,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a5ff-0ef9-7793-b1d7-b8b6b7f5bc0a",
+              "id": "01a2a6bf-494f-7f1d-8350-e8992b46b3ab",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/1QjKGE4nJDpu.jpg",
               "sortOrder": 6,
               "description": "",
@@ -5571,7 +5571,7 @@
       "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
       "roomInfo": "",
       "usageGuide": "",
-      "group": "온돌18평",
+      "group": "온돌18평(오션뷰)",
       "size": 59.5,
       "baseOccupancy": 6,
       "maxOccupancy": 8,
@@ -5639,7 +5639,7 @@
         {
           "thumbnail": [
             {
-              "id": "01a2a61a-7137-74ca-86d4-4ee434e627ef",
+              "id": "01a2a6bf-48ff-7887-b908-4b2b3d2da45a",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/DawAVhr9GJs1.jpg",
               "sortOrder": 1,
               "description": "",
@@ -5649,7 +5649,7 @@
           ],
           "interior": [
             {
-              "id": "01a2a61a-7137-75ac-ab0d-8f551636e8e4",
+              "id": "01a2a6bf-48ff-78ba-8e83-26f5a09953d2",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/u8N39xi1SAR4.jpg",
               "sortOrder": 2,
               "description": "",
@@ -5657,7 +5657,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-7137-7668-9f23-06a82a44ec8e",
+              "id": "01a2a6bf-48ff-78d6-8402-1dbc33bb9adf",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/3KCxojAwvYZb.jpg",
               "sortOrder": 3,
               "description": "",
@@ -5665,7 +5665,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-7137-7673-9418-af56553c871c",
+              "id": "01a2a6bf-48ff-78e3-8bea-c3509b28ee69",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/1kndb6p0jvlS.jpg",
               "sortOrder": 4,
               "description": "",
@@ -5673,7 +5673,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-7137-76aa-a9b7-8f08dc238ec0",
+              "id": "01a2a6bf-48ff-7900-983d-b147d775cf29",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/LEPvIHDOSgYT.jpg",
               "sortOrder": 5,
               "description": "",
@@ -5681,7 +5681,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-7137-76ce-b65e-6210e3cc611c",
+              "id": "01a2a6bf-48ff-791c-a2c3-eec26a5f5ba8",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/9N0yMKTtu7d1.jpg",
               "sortOrder": 6,
               "description": "",
@@ -5689,7 +5689,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-7137-76da-9087-e2980389e2d5",
+              "id": "01a2a6bf-48ff-7936-9b5b-8010b8d918c0",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/cij3t2s1CNvB.jpg",
               "sortOrder": 7,
               "description": "",
@@ -5697,7 +5697,7 @@
               "blockId": null
             },
             {
-              "id": "01a2a61a-7137-76ef-81c7-4a4ff643dd17",
+              "id": "01a2a6bf-48ff-796b-b0ea-427ccf2c82d6",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/23/FXuxazyg3ZfQ.jpg",
               "sortOrder": 8,
               "description": "",
@@ -5716,7 +5716,7 @@
       "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
       "roomInfo": "",
       "usageGuide": "",
-      "group": "온돌18평",
+      "group": "온돌18평(오션뷰)",
       "size": 59.5,
       "baseOccupancy": 6,
       "maxOccupancy": 8,
@@ -5861,7 +5861,7 @@
       "description": "원룸형, 온돌룸(침구세트3)+주방1+화장실1\r\n바다전망, 10평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,인덕션,무선인터넷,화재 감지기,커피포트,소화기",
       "roomInfo": "",
       "usageGuide": "",
-      "group": "온돌18평",
+      "group": "온돌18평(오션뷰)",
       "size": 59.5,
       "baseOccupancy": 6,
       "maxOccupancy": 8,
