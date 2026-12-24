@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.20.0",
-    "generatedAt": "2026-12-24T03:31:41.674395347Z",
+    "version": "1.21.0",
+    "generatedAt": "2026-12-24T03:33:22.118950440Z",
     "templateType": "full_banner_slider_group",
     "propertyId": "01a2502a-45fc-70d1-8d72-28088fb11bef",
     "homepageId": "01a2a5d6-bc6d-79a2-9765-9d4adb34b712"
@@ -6315,7 +6315,7 @@
                 "description": "Where the Sun Meets the Sea"
               },
               "gallery": {
-                "title": "",
+                "title": "Special Offers",
                 "images": [ ],
                 "videos": [ ],
                 "mediaType": "image",
