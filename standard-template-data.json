@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.31.0",
-    "generatedAt": "2026-12-24T05:31:15.669123963Z",
+    "version": "1.32.0",
+    "generatedAt": "2026-12-24T05:31:32.270446829Z",
     "templateType": "full_banner_slider_group",
     "propertyId": "01a2502a-45fc-70d1-8d72-28088fb11bef",
     "homepageId": "01a2a5d6-bc6d-79a2-9765-9d4adb34b712"
@@ -6371,7 +6371,7 @@
                     "id": "01a2a61e-4845-730e-84c8-0a0c67542426",
                     "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2a5d6-bc6d-79a2-9765-9d4adb34b712/index_gallery/1798083331784-jliftn74er.JPG",
                     "sortOrder": 3,
-                    "description": "",
+                    "description": "\t나란히 걷는 바닷길",
                     "isSelected": true,
                     "blockId": null
                   }
