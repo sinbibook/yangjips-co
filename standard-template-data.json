@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.24.0",
-    "generatedAt": "2026-12-24T05:02:44.013497264Z",
+    "version": "1.25.0",
+    "generatedAt": "2026-12-24T05:03:21.897523916Z",
     "templateType": "full_banner_slider_group",
     "propertyId": "01a2502a-45fc-70d1-8d72-28088fb11bef",
     "homepageId": "01a2a5d6-bc6d-79a2-9765-9d4adb34b712"
@@ -6586,7 +6586,7 @@
                     }
                   ],
                   "blockId": "8adf2999-28ee-4419-93ba-344c6044202a",
-                  "description": ""
+                  "description": "함께 나누는 맛있는 한끼"
                 },
                 {
                   "title": "Beach",
